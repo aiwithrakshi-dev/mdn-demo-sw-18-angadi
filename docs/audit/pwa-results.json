@@ -1,0 +1,25 @@
+{
+  "scope": "Built production assets with a finite local API proxy; no hosting/install prompt or real Android claim",
+  "records": [
+    {
+      "name": "Production worker installs and controls the seller shell",
+      "status": "pass"
+    },
+    {
+      "name": "Previously opened orders have a durable offline response",
+      "status": "pass"
+    },
+    {
+      "name": "Buyer private order responses are excluded from the worker cache",
+      "status": "pass"
+    },
+    {
+      "name": "Real logout clears all seller account and order cache entries",
+      "status": "pass"
+    },
+    {
+      "name": "Offline after logout cannot recover the prior seller or orders",
+      "status": "pass"
+    }
+  ]
+}

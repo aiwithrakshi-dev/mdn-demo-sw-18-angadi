@@ -1,0 +1,9158 @@
+[
+  {
+    "route": "/",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 86,
+        "height": 24
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Read the transcript",
+        "width": 177,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Questions? Chat on WhatsApp",
+        "width": 228,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore the product guides",
+        "width": 208,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 238,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Skip to content\nangadi\nMade for the shop behind your Instagram\nFrom ‘price?’\nto packed,\nin one app.\n",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/--320-light.png",
+    "elapsedMs": 2078
+  },
+  {
+    "route": "/guides",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "angadi\nA LITTLE HELP ALONG THE WAY\nGet to know your new workspace.\n\nShort guides for the everyday th",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-guides-320-light.png",
+    "elapsedMs": 1681
+  },
+  {
+    "route": "/privacy",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "angadi\nCLEAR AND SIMPLE\nPrivacy policy\n\nAngadi helps independent sellers receive and fulfil orders. ",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-privacy-320-light.png",
+    "elapsedMs": 1647
+  },
+  {
+    "route": "/terms",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "angadi\nCLEAR AND SIMPLE\nTerms of use\n\nAngadi helps independent sellers receive and fulfil orders. Th",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-terms-320-light.png",
+    "elapsedMs": 1599
+  },
+  {
+    "route": "/app/shipping",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": true,
+    "scrollWidth": 344,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Mysuru Silk Saree House\nDemo plan · no billing\nM\nGROW STEADILY\nShipping\n\nPrint the next label, then ",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-shipping-320-light.png",
+    "elapsedMs": 6308
+  },
+  {
+    "route": "/app/team",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Mysuru Silk Saree House\nDemo plan · no billing\nM\nWORKSPACE\nTeam\n\nGive people the access they need to",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-team-320-light.png",
+    "elapsedMs": 3790
+  },
+  {
+    "route": "/app/team",
+    "viewport": [
+      360,
+      740
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 360,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 328,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Mysuru Silk Saree House\nDemo plan · no billing\nM\nWORKSPACE\nTeam\n\nGive people the access they need to",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-team-360-light.png",
+    "elapsedMs": 3910
+  },
+  {
+    "route": "/app",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "View reports",
+        "width": 103,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "See all orders",
+        "width": 111,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-768-light.png",
+    "elapsedMs": 5929
+  },
+  {
+    "route": "/app/orders",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "All",
+        "width": 41,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "New",
+        "width": 53,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Confirmed",
+        "width": 94,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Packed",
+        "width": 74,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Shipped",
+        "width": 79,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Delivered",
+        "width": 89,
+        "height": 35
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9413163-7E09",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9261928-0219",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9120169-5993",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9021446-1497",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8902609-D338",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8884680-F6A0",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8862349-97AE",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8828993-EF64",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8794368-6D85",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8706590-A971",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8524296-1E0D",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8501686-AA5C",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8323023-87E8",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8279585-40A5",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8233898-197F",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8229571-7BAA",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8184685-75BD",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8075762-888C",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8068561-3C03",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-7038724-64DA",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1001",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9274746-9D56",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9034979-FC47",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1181",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1091",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1002",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1182",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1092",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1003",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1183",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1093",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1004",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1184",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1094",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1005",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1185",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1095",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1006",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1186",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1096",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1097",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1007",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1187",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1098",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1008",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1188",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1099",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1009",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1189",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1100",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "label": "Open shipping",
+        "width": 116,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-orders-768-light.png",
+    "elapsedMs": 5290
+  },
+  {
+    "route": "/app/products",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Filter",
+        "width": 90,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-products-768-light.png",
+    "elapsedMs": 5184
+  },
+  {
+    "route": "/app/collections",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Filter",
+        "width": 90,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-collections-768-light.png",
+    "elapsedMs": 4969
+  },
+  {
+    "route": "/app/replies",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-replies-768-light.png",
+    "elapsedMs": 4727
+  },
+  {
+    "route": "/app/inbox",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-inbox-768-light.png",
+    "elapsedMs": 4687
+  },
+  {
+    "route": "/app/customers",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Segments",
+        "width": 128,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-customers-768-light.png",
+    "elapsedMs": 5492
+  },
+  {
+    "route": "/app/shipping",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-shipping-768-light.png",
+    "elapsedMs": 5970
+  },
+  {
+    "route": "/app/reports",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-reports-768-light.png",
+    "elapsedMs": 5025
+  },
+  {
+    "route": "/app/share",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Copy shop link",
+        "width": 25,
+        "height": 25
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-share-768-light.png",
+    "elapsedMs": 4495
+  },
+  {
+    "route": "/app/team",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-team-768-light.png",
+    "elapsedMs": 4098
+  },
+  {
+    "route": "/app/settings",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "Policies",
+        "width": 72,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Payments",
+        "width": 87,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Delivery",
+        "width": 77,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Notifications",
+        "width": 106,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Data & privacy",
+        "width": 120,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-settings-768-light.png",
+    "elapsedMs": 4371
+  },
+  {
+    "route": "/app/about",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "Visit mydesignnexus.in",
+        "width": 426,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "+91 8861 241984",
+        "width": 426,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-about-768-light.png",
+    "elapsedMs": 2591
+  },
+  {
+    "route": "/app/design-system",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "light",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-design-system-768-light.png",
+    "elapsedMs": 2714
+  },
+  {
+    "route": "/",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 86,
+        "height": 24
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Read the transcript",
+        "width": 177,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Questions? Chat on WhatsApp",
+        "width": 228,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore the product guides",
+        "width": 208,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 238,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Skip to content\nangadi\nMade for the shop behind your Instagram\nFrom ‘price?’\nto packed,\nin one app.\n",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/--320-dark.png",
+    "elapsedMs": 2079
+  },
+  {
+    "route": "/guides",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Explore in the live demo",
+        "width": 238,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "angadi\nA LITTLE HELP ALONG THE WAY\nGet to know your new workspace.\n\nShort guides for the everyday th",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-guides-320-dark.png",
+    "elapsedMs": 1645
+  },
+  {
+    "route": "/privacy",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "angadi\nCLEAR AND SIMPLE\nPrivacy policy\n\nAngadi helps independent sellers receive and fulfil orders. ",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-privacy-320-dark.png",
+    "elapsedMs": 1569
+  },
+  {
+    "route": "/terms",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Angadi home",
+        "width": 108,
+        "height": 32
+      },
+      {
+        "tag": "A",
+        "label": "Product guides",
+        "width": 102,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Privacy",
+        "width": 51,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Terms",
+        "width": 41,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "Get in touch",
+        "width": 99,
+        "height": 21
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "angadi\nCLEAR AND SIMPLE\nTerms of use\n\nAngadi helps independent sellers receive and fulfil orders. Th",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-terms-320-dark.png",
+    "elapsedMs": 1584
+  },
+  {
+    "route": "/app/shipping",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Mysuru Silk Saree House\nDemo plan · no billing\nM\nGROW STEADILY\nShipping\n\nPrint the next label, then ",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-shipping-320-dark.png",
+    "elapsedMs": 5973
+  },
+  {
+    "route": "/app/team",
+    "viewport": [
+      320,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 320,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 288,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Mysuru Silk Saree House\nDemo plan · no billing\nM\nWORKSPACE\nTeam\n\nGive people the access they need to",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-team-320-dark.png",
+    "elapsedMs": 3685
+  },
+  {
+    "route": "/app/team",
+    "viewport": [
+      360,
+      740
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 360,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "BUTTON",
+        "label": "Open menu",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 328,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "Mysuru Silk Saree House\nDemo plan · no billing\nM\nWORKSPACE\nTeam\n\nGive people the access they need to",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-team-360-dark.png",
+    "elapsedMs": 3911
+  },
+  {
+    "route": "/app",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "View reports",
+        "width": 103,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "See all orders",
+        "width": 111,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-768-dark.png",
+    "elapsedMs": 5989
+  },
+  {
+    "route": "/app/orders",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "All",
+        "width": 41,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "New",
+        "width": 53,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Confirmed",
+        "width": 94,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Packed",
+        "width": 74,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Shipped",
+        "width": 79,
+        "height": 35
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Delivered",
+        "width": 89,
+        "height": 35
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9413163-7E09",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9261928-0219",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9120169-5993",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9021446-1497",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8902609-D338",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8884680-F6A0",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8862349-97AE",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8828993-EF64",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8794368-6D85",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8706590-A971",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8524296-1E0D",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8501686-AA5C",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8323023-87E8",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8279585-40A5",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8233898-197F",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8229571-7BAA",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8184685-75BD",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8075762-888C",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-8068561-3C03",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-7038724-64DA",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1001",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9274746-9D56",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-9034979-FC47",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1181",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1091",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1002",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1182",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1092",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1003",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1183",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1093",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1004",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1184",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1094",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1005",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1185",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1095",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1006",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1186",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1096",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1097",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1007",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1187",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1098",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1008",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1188",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1099",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1009",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1189",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "INPUT",
+        "label": "Select AN-1100",
+        "width": 20,
+        "height": 48
+      },
+      {
+        "tag": "A",
+        "label": "Open shipping",
+        "width": 116,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-orders-768-dark.png",
+    "elapsedMs": 5067
+  },
+  {
+    "route": "/app/products",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Filter",
+        "width": 90,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-products-768-dark.png",
+    "elapsedMs": 5102
+  },
+  {
+    "route": "/app/collections",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Filter",
+        "width": 90,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-collections-768-dark.png",
+    "elapsedMs": 4430
+  },
+  {
+    "route": "/app/replies",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-replies-768-dark.png",
+    "elapsedMs": 4469
+  },
+  {
+    "route": "/app/inbox",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-inbox-768-dark.png",
+    "elapsedMs": 4394
+  },
+  {
+    "route": "/app/customers",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Segments",
+        "width": 128,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-customers-768-dark.png",
+    "elapsedMs": 5187
+  },
+  {
+    "route": "/app/shipping",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Open label",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-shipping-768-dark.png",
+    "elapsedMs": 6099
+  },
+  {
+    "route": "/app/reports",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-reports-768-dark.png",
+    "elapsedMs": 5020
+  },
+  {
+    "route": "/app/share",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Copy shop link",
+        "width": 25,
+        "height": 25
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-share-768-dark.png",
+    "elapsedMs": 4509
+  },
+  {
+    "route": "/app/team",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-team-768-dark.png",
+    "elapsedMs": 3788
+  },
+  {
+    "route": "/app/settings",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "Policies",
+        "width": 72,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Payments",
+        "width": 87,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Delivery",
+        "width": 77,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Notifications",
+        "width": 106,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "Data & privacy",
+        "width": 120,
+        "height": 36
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-settings-768-dark.png",
+    "elapsedMs": 4259
+  },
+  {
+    "route": "/app/about",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "Visit mydesignnexus.in",
+        "width": 426,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "+91 8861 241984",
+        "width": 426,
+        "height": 20
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-about-768-dark.png",
+    "elapsedMs": 2609
+  },
+  {
+    "route": "/app/design-system",
+    "viewport": [
+      768,
+      1024
+    ],
+    "theme": "dark",
+    "status": 200,
+    "overflow": false,
+    "scrollWidth": 768,
+    "credit": true,
+    "contact": true,
+    "h1": 1,
+    "smallTargets": [
+      {
+        "tag": "A",
+        "label": "Angadi Today",
+        "width": 108,
+        "height": 34
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Collapse sidebar",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Today",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Orders",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Products",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Collections",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Inbox",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Replies",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Customers",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Shipping",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Reports",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Share shop",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Team",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "Settings",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "About Angadi",
+        "width": 227,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 211,
+        "height": 40
+      },
+      {
+        "tag": "BUTTON",
+        "label": "Notifications",
+        "width": 40,
+        "height": 40
+      },
+      {
+        "tag": "A",
+        "label": "Account settings",
+        "width": 38,
+        "height": 38
+      },
+      {
+        "tag": "A",
+        "label": "mydesignnexus — https://www.mydesignnexus.in/",
+        "width": 282,
+        "height": 42
+      },
+      {
+        "tag": "A",
+        "label": "WhatsApp Contact: +91 8861 241984",
+        "width": 452,
+        "height": 24
+      }
+    ],
+    "violations": [],
+    "text": "a\nangadi\nRUN YOUR SHOP\nToday\nOrders\nProducts\nCollections\nSTAY CLOSE\nInbox\nReplies\nCustomers\nGROW STE",
+    "errors": [],
+    "screenshot": "docs/audit/screenshots/-app-design-system-768-dark.png",
+    "elapsedMs": 2711
+  }
+]

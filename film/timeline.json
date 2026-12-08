@@ -1,0 +1,1762 @@
+{
+  "version": "measured-1.0.0",
+  "status": "measured_audio_ready",
+  "note": "Measured from local manus-speech-to-text word-granularity JSON. STT emitted timestamped words plus sentence spans; authored captions remain script text. Chapter visuals use a 0.6s inter-chapter hold and minimum 11s feature scene where speech is shorter.",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "sampleRate": 48000
+  },
+  "targetDurationSeconds": 120,
+  "masterDurationSeconds": 123.5,
+  "chapterGapSeconds": 0.6,
+  "audioSources": [
+    {
+      "id": "01-introduction",
+      "rawDuration": 17.48,
+      "sttDuration": 17.48,
+      "firstWord": 0.4,
+      "lastWord": 17.18,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "02-storefront",
+      "rawDuration": 17.68,
+      "sttDuration": 17.68,
+      "firstWord": 0.32,
+      "lastWord": 17.48,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "03-reply-kit",
+      "rawDuration": 15.56,
+      "sttDuration": 15.56,
+      "firstWord": 0.34,
+      "lastWord": 15.18,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "04-checkout-whatsapp",
+      "rawDuration": 10.84,
+      "sttDuration": 10.84,
+      "firstWord": 0.3,
+      "lastWord": 10.46,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "05-pay-confirm",
+      "rawDuration": 10.4,
+      "sttDuration": 10.4,
+      "firstWord": 0.32,
+      "lastWord": 10.12,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "06-order-board",
+      "rawDuration": 11.12,
+      "sttDuration": 11.12,
+      "firstWord": 0.42,
+      "lastWord": 10.74,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "07-labels-tracking",
+      "rawDuration": 10.16,
+      "sttDuration": 10.16,
+      "firstWord": 0.32,
+      "lastWord": 9.86,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "08-repeat-buyers",
+      "rawDuration": 14.08,
+      "sttDuration": 14.08,
+      "firstWord": 0.3,
+      "lastWord": 13.74,
+      "sampleRate": 24000,
+      "channels": 1
+    },
+    {
+      "id": "09-outro",
+      "rawDuration": 13.12,
+      "sttDuration": 13.12,
+      "firstWord": 0.38,
+      "lastWord": 12.86,
+      "sampleRate": 24000,
+      "channels": 1
+    }
+  ],
+  "derivedNarration": {
+    "path": "audio/narration.wav",
+    "sampleRate": 48000,
+    "channels": 1,
+    "duration": 123.5
+  },
+  "chapters": [
+    {
+      "id": "01-introduction",
+      "kind": "introduction",
+      "chapterCut": 0.0,
+      "plannedEnd": 16.78,
+      "speechEnvelope": {
+        "start": 0.4,
+        "end": 17.18
+      },
+      "rawWavDuration": 17.48,
+      "speechDuration": 16.78,
+      "visualDuration": 16.78,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/01-introduction.wav",
+      "sttJson": "audio/01-introduction_transcription_20261204_065526.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/01-introduction-speech-48k.wav",
+      "beats": [
+        {
+          "id": "01-a",
+          "text": "Welcome to Angadi, the simple way for Instagram sellers to take orders on WhatsApp.",
+          "onScreen": "headline",
+          "cue": "chapter cut + headline rise",
+          "plannedStart": 0.0,
+          "start": 0.0,
+          "end": 5.86,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 5.86,
+          "wordTimestamps": [
+            {
+              "word": "Welcome",
+              "start": 0.0,
+              "end": 0.42
+            },
+            {
+              "word": "to",
+              "start": 0.46,
+              "end": 0.56
+            },
+            {
+              "word": "Angaadi,",
+              "start": 0.64,
+              "end": 1.08
+            },
+            {
+              "word": "the",
+              "start": 1.66,
+              "end": 1.78
+            },
+            {
+              "word": "simple",
+              "start": 1.88,
+              "end": 2.28
+            },
+            {
+              "word": "way",
+              "start": 2.36,
+              "end": 2.78
+            },
+            {
+              "word": "for",
+              "start": 2.86,
+              "end": 3.02
+            },
+            {
+              "word": "Instagram",
+              "start": 3.12,
+              "end": 3.7
+            },
+            {
+              "word": "sellers",
+              "start": 3.82,
+              "end": 4.24
+            },
+            {
+              "word": "to",
+              "start": 4.3,
+              "end": 4.38
+            },
+            {
+              "word": "take",
+              "start": 4.44,
+              "end": 4.7
+            },
+            {
+              "word": "orders",
+              "start": 4.78,
+              "end": 5.14
+            },
+            {
+              "word": "on",
+              "start": 5.2,
+              "end": 5.3
+            },
+            {
+              "word": "WhatsApp.",
+              "start": 5.34,
+              "end": 5.86
+            }
+          ],
+          "sttText": "Welcome to Angaadi, the simple way for Instagram sellers to take orders on WhatsApp."
+        },
+        {
+          "id": "01-b",
+          "text": "Turn a bio visit into a clear shop, a complete order, and a next step. See the work clearly, from first tap to final follow-up.",
+          "onScreen": "callout",
+          "cue": "callout card pops",
+          "plannedStart": 6.7,
+          "start": 6.82,
+          "end": 16.78,
+          "measuredStartInChapter": 6.82,
+          "measuredEndInChapter": 16.78,
+          "wordTimestamps": [
+            {
+              "word": "Turn",
+              "start": 6.82,
+              "end": 7.04
+            },
+            {
+              "word": "a",
+              "start": 7.1,
+              "end": 7.18
+            },
+            {
+              "word": "bio",
+              "start": 7.26,
+              "end": 7.58
+            },
+            {
+              "word": "visit",
+              "start": 7.639,
+              "end": 7.94
+            },
+            {
+              "word": "into",
+              "start": 8.28,
+              "end": 8.5
+            },
+            {
+              "word": "a",
+              "start": 8.56,
+              "end": 8.6
+            },
+            {
+              "word": "clear",
+              "start": 8.76,
+              "end": 9.06
+            },
+            {
+              "word": "shop,",
+              "start": 9.14,
+              "end": 9.46
+            },
+            {
+              "word": "a",
+              "start": 9.82,
+              "end": 9.9
+            },
+            {
+              "word": "complete",
+              "start": 9.96,
+              "end": 10.44
+            },
+            {
+              "word": "order,",
+              "start": 10.5,
+              "end": 10.78
+            },
+            {
+              "word": "and",
+              "start": 11.18,
+              "end": 11.28
+            },
+            {
+              "word": "a",
+              "start": 11.34,
+              "end": 11.4
+            },
+            {
+              "word": "next",
+              "start": 11.46,
+              "end": 11.64
+            },
+            {
+              "word": "step.",
+              "start": 11.74,
+              "end": 12.02
+            },
+            {
+              "word": "See",
+              "start": 12.8,
+              "end": 12.96
+            },
+            {
+              "word": "the",
+              "start": 13.0,
+              "end": 13.1
+            },
+            {
+              "word": "work",
+              "start": 13.16,
+              "end": 13.4
+            },
+            {
+              "word": "clearly",
+              "start": 13.48,
+              "end": 13.88
+            },
+            {
+              "word": "from",
+              "start": 14.26,
+              "end": 14.52
+            },
+            {
+              "word": "first",
+              "start": 14.62,
+              "end": 14.94
+            },
+            {
+              "word": "tap",
+              "start": 15.0,
+              "end": 15.5
+            },
+            {
+              "word": "to",
+              "start": 15.56,
+              "end": 15.7
+            },
+            {
+              "word": "final",
+              "start": 15.819,
+              "end": 16.2
+            },
+            {
+              "word": "follow-up.",
+              "start": 16.26,
+              "end": 16.78
+            }
+          ],
+          "sttText": "Turn a bio visit into a clear shop, a complete order, and a next step. See the work clearly from first tap to final follow-up."
+        }
+      ]
+    },
+    {
+      "id": "02-storefront",
+      "kind": "feature",
+      "chapterCut": 17.38,
+      "plannedEnd": 34.54,
+      "speechEnvelope": {
+        "start": 0.32,
+        "end": 17.48
+      },
+      "rawWavDuration": 17.68,
+      "speechDuration": 17.16,
+      "visualDuration": 17.16,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/02-storefront.wav",
+      "sttJson": "audio/02-storefront_transcription_20261204_065529.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/02-storefront-speech-48k.wav",
+      "beats": [
+        {
+          "id": "02-a",
+          "text": "A storefront link gives your products a home beyond the feed.",
+          "onScreen": "headline",
+          "cue": "storefront route visible",
+          "plannedStart": 12.0,
+          "start": 17.38,
+          "end": 21.72,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 4.34,
+          "wordTimestamps": [
+            {
+              "word": "A",
+              "start": 17.38,
+              "end": 17.46
+            },
+            {
+              "word": "storefront",
+              "start": 17.56,
+              "end": 18.24
+            },
+            {
+              "word": "link",
+              "start": 18.3,
+              "end": 18.88
+            },
+            {
+              "word": "gives",
+              "start": 19.0,
+              "end": 19.22
+            },
+            {
+              "word": "your",
+              "start": 19.26,
+              "end": 19.38
+            },
+            {
+              "word": "products",
+              "start": 19.42,
+              "end": 20.06
+            },
+            {
+              "word": "a",
+              "start": 20.16,
+              "end": 20.22
+            },
+            {
+              "word": "home",
+              "start": 20.34,
+              "end": 20.66
+            },
+            {
+              "word": "beyond",
+              "start": 20.74,
+              "end": 21.24
+            },
+            {
+              "word": "the",
+              "start": 21.28,
+              "end": 21.38
+            },
+            {
+              "word": "feed.",
+              "start": 21.44,
+              "end": 21.72
+            }
+          ],
+          "sttText": "A storefront link gives your products a home beyond the feed."
+        },
+        {
+          "id": "02-b",
+          "text": "Share collections, variants, prices, policies, and delivery terms in one fast page. Share it from your bio, product links, or a story QR.",
+          "onScreen": "bullets",
+          "cue": "bullets reveal in order",
+          "plannedStart": 17.8,
+          "start": 22.4,
+          "end": 34.54,
+          "measuredStartInChapter": 5.02,
+          "measuredEndInChapter": 17.16,
+          "wordTimestamps": [
+            {
+              "word": "Share",
+              "start": 22.4,
+              "end": 22.66
+            },
+            {
+              "word": "collections,",
+              "start": 22.72,
+              "end": 23.4
+            },
+            {
+              "word": "variants,",
+              "start": 23.78,
+              "end": 24.36
+            },
+            {
+              "word": "prices,",
+              "start": 24.72,
+              "end": 25.26
+            },
+            {
+              "word": "policies,",
+              "start": 25.84,
+              "end": 26.38
+            },
+            {
+              "word": "and",
+              "start": 26.78,
+              "end": 26.96
+            },
+            {
+              "word": "delivery",
+              "start": 27.02,
+              "end": 27.5
+            },
+            {
+              "word": "terms",
+              "start": 27.58,
+              "end": 28.22
+            },
+            {
+              "word": "in",
+              "start": 28.3,
+              "end": 28.48
+            },
+            {
+              "word": "one",
+              "start": 28.62,
+              "end": 28.9
+            },
+            {
+              "word": "fast",
+              "start": 29.02,
+              "end": 29.38
+            },
+            {
+              "word": "page.",
+              "start": 29.44,
+              "end": 29.76
+            },
+            {
+              "word": "Share",
+              "start": 30.42,
+              "end": 30.62
+            },
+            {
+              "word": "it",
+              "start": 30.66,
+              "end": 30.78
+            },
+            {
+              "word": "from",
+              "start": 30.84,
+              "end": 31.0
+            },
+            {
+              "word": "your",
+              "start": 31.04,
+              "end": 31.14
+            },
+            {
+              "word": "bio,",
+              "start": 31.2,
+              "end": 31.5
+            },
+            {
+              "word": "product",
+              "start": 32.06,
+              "end": 32.46
+            },
+            {
+              "word": "links,",
+              "start": 32.52,
+              "end": 32.8
+            },
+            {
+              "word": "or",
+              "start": 33.24,
+              "end": 33.52
+            },
+            {
+              "word": "a",
+              "start": 33.6,
+              "end": 33.66
+            },
+            {
+              "word": "story",
+              "start": 33.76,
+              "end": 34.08
+            },
+            {
+              "word": "QR",
+              "start": 34.24,
+              "end": 34.54
+            }
+          ],
+          "sttText": "Share collections, variants, prices, policies, and delivery terms in one fast page. Share it from your bio, product links, or a story QR"
+        }
+      ]
+    },
+    {
+      "id": "03-reply-kit",
+      "kind": "feature",
+      "chapterCut": 35.14,
+      "plannedEnd": 49.98,
+      "speechEnvelope": {
+        "start": 0.34,
+        "end": 15.18
+      },
+      "rawWavDuration": 15.56,
+      "speechDuration": 14.84,
+      "visualDuration": 14.84,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/03-reply-kit.wav",
+      "sttJson": "audio/03-reply-kit_transcription_20261204_065532.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/03-reply-kit-speech-48k.wav",
+      "beats": [
+        {
+          "id": "03-a",
+          "text": "When someone asks price, the reply kit keeps the answer ready.",
+          "onScreen": "headline",
+          "cue": "reply kit route visible",
+          "plannedStart": 25.5,
+          "start": 35.14,
+          "end": 39.54,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 4.4,
+          "wordTimestamps": [
+            {
+              "word": "When",
+              "start": 35.14,
+              "end": 35.34
+            },
+            {
+              "word": "someone",
+              "start": 35.42,
+              "end": 35.72
+            },
+            {
+              "word": "asks",
+              "start": 35.82,
+              "end": 36.14
+            },
+            {
+              "word": "price,",
+              "start": 36.26,
+              "end": 36.74
+            },
+            {
+              "word": "the",
+              "start": 37.3,
+              "end": 37.36
+            },
+            {
+              "word": "reply",
+              "start": 37.42,
+              "end": 37.88
+            },
+            {
+              "word": "kit",
+              "start": 37.94,
+              "end": 38.14
+            },
+            {
+              "word": "keeps",
+              "start": 38.42,
+              "end": 38.68
+            },
+            {
+              "word": "the",
+              "start": 38.74,
+              "end": 38.84
+            },
+            {
+              "word": "answer",
+              "start": 38.9,
+              "end": 39.22
+            },
+            {
+              "word": "ready.",
+              "start": 39.28,
+              "end": 39.54
+            }
+          ],
+          "sttText": "When someone asks price, the reply kit keeps the answer ready."
+        },
+        {
+          "id": "03-b",
+          "text": "Choose the product link, copy the saved reply, and continue the conversation without losing context. English, Kannada, and Hindi stay ready.",
+          "onScreen": "bullets",
+          "cue": "copy action + inbox thread",
+          "plannedStart": 31.2,
+          "start": 40.22,
+          "end": 49.98,
+          "measuredStartInChapter": 5.08,
+          "measuredEndInChapter": 14.84,
+          "wordTimestamps": [
+            {
+              "word": "Choose",
+              "start": 40.22,
+              "end": 40.46
+            },
+            {
+              "word": "the",
+              "start": 40.5,
+              "end": 40.6
+            },
+            {
+              "word": "product",
+              "start": 40.64,
+              "end": 41.02
+            },
+            {
+              "word": "link,",
+              "start": 41.08,
+              "end": 41.34
+            },
+            {
+              "word": "copy",
+              "start": 41.78,
+              "end": 42.06
+            },
+            {
+              "word": "the",
+              "start": 42.12,
+              "end": 42.22
+            },
+            {
+              "word": "saved",
+              "start": 42.3,
+              "end": 42.56
+            },
+            {
+              "word": "reply,",
+              "start": 42.6,
+              "end": 43.02
+            },
+            {
+              "word": "and",
+              "start": 43.54,
+              "end": 43.7
+            },
+            {
+              "word": "continue",
+              "start": 43.78,
+              "end": 44.24
+            },
+            {
+              "word": "the",
+              "start": 44.28,
+              "end": 44.36
+            },
+            {
+              "word": "conversation",
+              "start": 44.42,
+              "end": 45.12
+            },
+            {
+              "word": "without",
+              "start": 45.32,
+              "end": 45.7
+            },
+            {
+              "word": "losing",
+              "start": 45.76,
+              "end": 46.1
+            },
+            {
+              "word": "context.",
+              "start": 46.16,
+              "end": 46.68
+            },
+            {
+              "word": "Hindi,",
+              "start": 47.34,
+              "end": 47.78
+            },
+            {
+              "word": "Kannada",
+              "start": 48.02,
+              "end": 48.46
+            },
+            {
+              "word": "or",
+              "start": 48.82,
+              "end": 48.98
+            },
+            {
+              "word": "Hindi",
+              "start": 49.06,
+              "end": 49.36
+            },
+            {
+              "word": "stay",
+              "start": 49.48,
+              "end": 49.64
+            },
+            {
+              "word": "ready.",
+              "start": 49.72,
+              "end": 49.98
+            }
+          ],
+          "sttText": "Choose the product link, copy the saved reply, and continue the conversation without losing context. Hindi, Kannada or Hindi stay ready."
+        }
+      ]
+    },
+    {
+      "id": "04-checkout-whatsapp",
+      "kind": "feature",
+      "chapterCut": 50.58,
+      "plannedEnd": 61.58,
+      "speechEnvelope": {
+        "start": 0.3,
+        "end": 10.46
+      },
+      "rawWavDuration": 10.84,
+      "speechDuration": 10.16,
+      "visualDuration": 11.0,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/04-checkout-whatsapp.wav",
+      "sttJson": "audio/04-checkout-whatsapp_transcription_20261204_065536.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/04-checkout-whatsapp-speech-48k.wav",
+      "beats": [
+        {
+          "id": "04-a",
+          "text": "Checkout shows the full total before the buyer places the order.",
+          "onScreen": "headline",
+          "cue": "charges summary visible",
+          "plannedStart": 39.0,
+          "start": 50.58,
+          "end": 54.58,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 4.0,
+          "wordTimestamps": [
+            {
+              "word": "Checkout",
+              "start": 50.58,
+              "end": 51.04
+            },
+            {
+              "word": "shows",
+              "start": 51.1,
+              "end": 51.48
+            },
+            {
+              "word": "the",
+              "start": 51.54,
+              "end": 51.74
+            },
+            {
+              "word": "full",
+              "start": 51.82,
+              "end": 52.08
+            },
+            {
+              "word": "total",
+              "start": 52.16,
+              "end": 52.54
+            },
+            {
+              "word": "before",
+              "start": 52.86,
+              "end": 53.18
+            },
+            {
+              "word": "the",
+              "start": 53.22,
+              "end": 53.3
+            },
+            {
+              "word": "buyer",
+              "start": 53.36,
+              "end": 53.66
+            },
+            {
+              "word": "places",
+              "start": 53.7,
+              "end": 54.12
+            },
+            {
+              "word": "the",
+              "start": 54.18,
+              "end": 54.28
+            },
+            {
+              "word": "order.",
+              "start": 54.339,
+              "end": 54.58
+            }
+          ],
+          "sttText": "Checkout shows the full total before the buyer places the order."
+        },
+        {
+          "id": "04-b",
+          "text": "Then the complete summary is ready to send to WhatsApp, with no hidden charge.",
+          "onScreen": "highlight",
+          "cue": "click-to-chat handoff",
+          "plannedStart": 45.4,
+          "start": 55.4,
+          "end": 60.74,
+          "measuredStartInChapter": 4.82,
+          "measuredEndInChapter": 10.16,
+          "wordTimestamps": [
+            {
+              "word": "Then",
+              "start": 55.4,
+              "end": 55.64
+            },
+            {
+              "word": "the",
+              "start": 56.12,
+              "end": 56.2
+            },
+            {
+              "word": "complete",
+              "start": 56.26,
+              "end": 56.76
+            },
+            {
+              "word": "summary",
+              "start": 56.84,
+              "end": 57.32
+            },
+            {
+              "word": "is",
+              "start": 57.4,
+              "end": 57.52
+            },
+            {
+              "word": "ready",
+              "start": 57.56,
+              "end": 57.8
+            },
+            {
+              "word": "to",
+              "start": 57.84,
+              "end": 57.94
+            },
+            {
+              "word": "send",
+              "start": 58.0,
+              "end": 58.2
+            },
+            {
+              "word": "to",
+              "start": 58.26,
+              "end": 58.34
+            },
+            {
+              "word": "WhatsApp",
+              "start": 58.399,
+              "end": 58.92
+            },
+            {
+              "word": "with",
+              "start": 59.46,
+              "end": 59.66
+            },
+            {
+              "word": "no",
+              "start": 59.76,
+              "end": 59.96
+            },
+            {
+              "word": "hidden",
+              "start": 60.04,
+              "end": 60.32
+            },
+            {
+              "word": "charge.",
+              "start": 60.38,
+              "end": 60.74
+            }
+          ],
+          "sttText": "Then the complete summary is ready to send to WhatsApp with no hidden charge."
+        }
+      ]
+    },
+    {
+      "id": "05-pay-confirm",
+      "kind": "feature",
+      "chapterCut": 62.18,
+      "plannedEnd": 73.18,
+      "speechEnvelope": {
+        "start": 0.32,
+        "end": 10.12
+      },
+      "rawWavDuration": 10.4,
+      "speechDuration": 9.8,
+      "visualDuration": 11.0,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/05-pay-confirm.wav",
+      "sttJson": "audio/05-pay-confirm_transcription_20261204_065539.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/05-pay-confirm-speech-48k.wav",
+      "beats": [
+        {
+          "id": "05-a",
+          "text": "Choose direct UPI to the seller, or cash on delivery with buyer confirmation.",
+          "onScreen": "headline",
+          "cue": "payment choice visible",
+          "plannedStart": 52.5,
+          "start": 62.18,
+          "end": 66.94,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 4.76,
+          "wordTimestamps": [
+            {
+              "word": "Choose",
+              "start": 62.18,
+              "end": 62.5
+            },
+            {
+              "word": "direct",
+              "start": 62.6,
+              "end": 62.94
+            },
+            {
+              "word": "UPI",
+              "start": 63.04,
+              "end": 63.46
+            },
+            {
+              "word": "to",
+              "start": 63.52,
+              "end": 63.6
+            },
+            {
+              "word": "the",
+              "start": 63.64,
+              "end": 63.74
+            },
+            {
+              "word": "seller",
+              "start": 63.82,
+              "end": 64.12
+            },
+            {
+              "word": "or",
+              "start": 64.56,
+              "end": 64.72
+            },
+            {
+              "word": "cash",
+              "start": 64.8,
+              "end": 65.08
+            },
+            {
+              "word": "on",
+              "start": 65.12,
+              "end": 65.22
+            },
+            {
+              "word": "delivery",
+              "start": 65.26,
+              "end": 65.66
+            },
+            {
+              "word": "with",
+              "start": 65.72,
+              "end": 65.879
+            },
+            {
+              "word": "buyer",
+              "start": 65.94,
+              "end": 66.22
+            },
+            {
+              "word": "confirmation.",
+              "start": 66.28,
+              "end": 66.94
+            }
+          ],
+          "sttText": "Choose direct UPI to the seller or cash on delivery with buyer confirmation."
+        },
+        {
+          "id": "05-b",
+          "text": "Angadi records the status, while money stays between buyer and seller.",
+          "onScreen": "highlight",
+          "cue": "status changes, no payment claim",
+          "plannedStart": 59.0,
+          "start": 67.54,
+          "end": 71.98,
+          "measuredStartInChapter": 5.36,
+          "measuredEndInChapter": 9.8,
+          "wordTimestamps": [
+            {
+              "word": "Angadi",
+              "start": 67.54,
+              "end": 67.96
+            },
+            {
+              "word": "records",
+              "start": 68.02,
+              "end": 68.44
+            },
+            {
+              "word": "the",
+              "start": 68.48,
+              "end": 68.58
+            },
+            {
+              "word": "status",
+              "start": 68.64,
+              "end": 69.02
+            },
+            {
+              "word": "while",
+              "start": 69.42,
+              "end": 69.68
+            },
+            {
+              "word": "money",
+              "start": 69.76,
+              "end": 70.0
+            },
+            {
+              "word": "stays",
+              "start": 70.14,
+              "end": 70.44
+            },
+            {
+              "word": "between",
+              "start": 70.5,
+              "end": 70.9
+            },
+            {
+              "word": "buyer",
+              "start": 70.98,
+              "end": 71.28
+            },
+            {
+              "word": "and",
+              "start": 71.44,
+              "end": 71.6
+            },
+            {
+              "word": "seller.",
+              "start": 71.68,
+              "end": 71.98
+            }
+          ],
+          "sttText": "Angadi records the status while money stays between buyer and seller."
+        }
+      ]
+    },
+    {
+      "id": "06-order-board",
+      "kind": "feature",
+      "chapterCut": 73.78,
+      "plannedEnd": 84.78,
+      "speechEnvelope": {
+        "start": 0.42,
+        "end": 10.74
+      },
+      "rawWavDuration": 11.12,
+      "speechDuration": 10.32,
+      "visualDuration": 11.0,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/06-order-board.wav",
+      "sttJson": "audio/06-order-board_transcription_20261204_065543.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/06-order-board-speech-48k.wav",
+      "beats": [
+        {
+          "id": "06-a",
+          "text": "The order board keeps New, Confirmed, Packed, and Shipped together.",
+          "onScreen": "headline",
+          "cue": "columns settle into view",
+          "plannedStart": 66.0,
+          "start": 73.78,
+          "end": 78.64,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 4.86,
+          "wordTimestamps": [
+            {
+              "word": "The",
+              "start": 73.78,
+              "end": 73.88
+            },
+            {
+              "word": "order",
+              "start": 73.96,
+              "end": 74.2
+            },
+            {
+              "word": "board",
+              "start": 74.28,
+              "end": 74.64
+            },
+            {
+              "word": "keeps",
+              "start": 74.76,
+              "end": 75.04
+            },
+            {
+              "word": "new,",
+              "start": 75.28,
+              "end": 75.58
+            },
+            {
+              "word": "confirmed,",
+              "start": 75.98,
+              "end": 76.74
+            },
+            {
+              "word": "packed,",
+              "start": 77.04,
+              "end": 77.44
+            },
+            {
+              "word": "and",
+              "start": 77.6,
+              "end": 77.78
+            },
+            {
+              "word": "shipped",
+              "start": 77.84,
+              "end": 78.16
+            },
+            {
+              "word": "together.",
+              "start": 78.22,
+              "end": 78.64
+            }
+          ],
+          "sttText": "The order board keeps new, confirmed, packed, and shipped together."
+        },
+        {
+          "id": "06-b",
+          "text": "Move work forward in batches, with the next action visible to the team.",
+          "onScreen": "highlight",
+          "cue": "batch action anchor",
+          "plannedStart": 72.4,
+          "start": 79.64,
+          "end": 84.1,
+          "measuredStartInChapter": 5.86,
+          "measuredEndInChapter": 10.32,
+          "wordTimestamps": [
+            {
+              "word": "Move",
+              "start": 79.64,
+              "end": 79.88
+            },
+            {
+              "word": "work",
+              "start": 79.96,
+              "end": 80.22
+            },
+            {
+              "word": "forward",
+              "start": 80.32,
+              "end": 80.72
+            },
+            {
+              "word": "in",
+              "start": 80.76,
+              "end": 80.88
+            },
+            {
+              "word": "batches",
+              "start": 80.94,
+              "end": 81.42
+            },
+            {
+              "word": "with",
+              "start": 81.88,
+              "end": 82.0
+            },
+            {
+              "word": "the",
+              "start": 82.04,
+              "end": 82.14
+            },
+            {
+              "word": "next",
+              "start": 82.22,
+              "end": 82.56
+            },
+            {
+              "word": "action",
+              "start": 82.66,
+              "end": 83.0
+            },
+            {
+              "word": "visible",
+              "start": 83.08,
+              "end": 83.5
+            },
+            {
+              "word": "to",
+              "start": 83.58,
+              "end": 83.64
+            },
+            {
+              "word": "the",
+              "start": 83.7,
+              "end": 83.78
+            },
+            {
+              "word": "team",
+              "start": 83.84,
+              "end": 84.1
+            }
+          ],
+          "sttText": "Move work forward in batches with the next action visible to the team"
+        }
+      ]
+    },
+    {
+      "id": "07-labels-tracking",
+      "kind": "feature",
+      "chapterCut": 85.38,
+      "plannedEnd": 96.38,
+      "speechEnvelope": {
+        "start": 0.32,
+        "end": 9.86
+      },
+      "rawWavDuration": 10.16,
+      "speechDuration": 9.54,
+      "visualDuration": 11.0,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/07-labels-tracking.wav",
+      "sttJson": "audio/07-labels-tracking_transcription_20261204_065546.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/07-labels-tracking-speech-48k.wav",
+      "beats": [
+        {
+          "id": "07-a",
+          "text": "Print a label, add the courier and tracking number, and share the private order link.",
+          "onScreen": "headline",
+          "cue": "label and tracking fields",
+          "plannedStart": 79.5,
+          "start": 85.38,
+          "end": 90.82,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 5.44,
+          "wordTimestamps": [
+            {
+              "word": "Print",
+              "start": 85.38,
+              "end": 85.64
+            },
+            {
+              "word": "a",
+              "start": 85.68,
+              "end": 85.72
+            },
+            {
+              "word": "label,",
+              "start": 85.8,
+              "end": 86.12
+            },
+            {
+              "word": "add",
+              "start": 86.76,
+              "end": 86.92
+            },
+            {
+              "word": "the",
+              "start": 86.98,
+              "end": 87.08
+            },
+            {
+              "word": "courier",
+              "start": 87.14,
+              "end": 87.52
+            },
+            {
+              "word": "and",
+              "start": 87.56,
+              "end": 87.68
+            },
+            {
+              "word": "tracking",
+              "start": 87.74,
+              "end": 88.1
+            },
+            {
+              "word": "number,",
+              "start": 88.16,
+              "end": 88.46
+            },
+            {
+              "word": "and",
+              "start": 89.1,
+              "end": 89.26
+            },
+            {
+              "word": "share",
+              "start": 89.36,
+              "end": 89.58
+            },
+            {
+              "word": "the",
+              "start": 89.64,
+              "end": 89.78
+            },
+            {
+              "word": "private",
+              "start": 89.84,
+              "end": 90.22
+            },
+            {
+              "word": "order",
+              "start": 90.28,
+              "end": 90.5
+            },
+            {
+              "word": "link.",
+              "start": 90.56,
+              "end": 90.82
+            }
+          ],
+          "sttText": "Print a label, add the courier and tracking number, and share the private order link."
+        },
+        {
+          "id": "07-b",
+          "text": "Buyers can follow delivery without creating an account.",
+          "onScreen": "highlight",
+          "cue": "buyer order page",
+          "plannedStart": 87.0,
+          "start": 91.62,
+          "end": 94.92,
+          "measuredStartInChapter": 6.24,
+          "measuredEndInChapter": 9.54,
+          "wordTimestamps": [
+            {
+              "word": "Buyers",
+              "start": 91.62,
+              "end": 92.02
+            },
+            {
+              "word": "can",
+              "start": 92.06,
+              "end": 92.26
+            },
+            {
+              "word": "follow",
+              "start": 92.36,
+              "end": 92.62
+            },
+            {
+              "word": "delivery",
+              "start": 92.68,
+              "end": 93.099
+            },
+            {
+              "word": "without",
+              "start": 93.48,
+              "end": 93.84
+            },
+            {
+              "word": "creating",
+              "start": 93.9,
+              "end": 94.34
+            },
+            {
+              "word": "an",
+              "start": 94.38,
+              "end": 94.44
+            },
+            {
+              "word": "account",
+              "start": 94.5,
+              "end": 94.92
+            }
+          ],
+          "sttText": "Buyers can follow delivery without creating an account"
+        }
+      ]
+    },
+    {
+      "id": "08-repeat-buyers",
+      "kind": "feature",
+      "chapterCut": 96.98,
+      "plannedEnd": 110.42,
+      "speechEnvelope": {
+        "start": 0.3,
+        "end": 13.74
+      },
+      "rawWavDuration": 14.08,
+      "speechDuration": 13.44,
+      "visualDuration": 13.44,
+      "gapAfter": 0.6,
+      "sourceWav": "audio/08-repeat-buyers.wav",
+      "sttJson": "audio/08-repeat-buyers_transcription_20261204_065549.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/08-repeat-buyers-speech-48k.wav",
+      "beats": [
+        {
+          "id": "08-a",
+          "text": "Customers are matched by phone, so delivered history can show repeat buyers.",
+          "onScreen": "headline",
+          "cue": "repeat badge visible",
+          "plannedStart": 93.0,
+          "start": 96.98,
+          "end": 102.48,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 5.5,
+          "wordTimestamps": [
+            {
+              "word": "Customers",
+              "start": 96.98,
+              "end": 97.56
+            },
+            {
+              "word": "are",
+              "start": 97.6,
+              "end": 97.7
+            },
+            {
+              "word": "matched",
+              "start": 97.78,
+              "end": 98.22
+            },
+            {
+              "word": "by",
+              "start": 98.28,
+              "end": 98.46
+            },
+            {
+              "word": "phone,",
+              "start": 98.5,
+              "end": 98.84
+            },
+            {
+              "word": "so",
+              "start": 99.3,
+              "end": 99.44
+            },
+            {
+              "word": "delivered",
+              "start": 99.56,
+              "end": 100.0
+            },
+            {
+              "word": "history",
+              "start": 100.1,
+              "end": 100.52
+            },
+            {
+              "word": "can",
+              "start": 100.92,
+              "end": 101.12
+            },
+            {
+              "word": "show",
+              "start": 101.18,
+              "end": 101.44
+            },
+            {
+              "word": "repeat",
+              "start": 101.5,
+              "end": 101.92
+            },
+            {
+              "word": "buyers.",
+              "start": 101.98,
+              "end": 102.48
+            }
+          ],
+          "sttText": "Customers are matched by phone, so delivered history can show repeat buyers."
+        },
+        {
+          "id": "08-b",
+          "text": "Use reports to understand sales, status, confirmation, and what to follow up one by one.",
+          "onScreen": "highlight",
+          "cue": "reports route visible",
+          "plannedStart": 99.4,
+          "start": 103.38,
+          "end": 110.42,
+          "measuredStartInChapter": 6.4,
+          "measuredEndInChapter": 13.44,
+          "wordTimestamps": [
+            {
+              "word": "Use",
+              "start": 103.38,
+              "end": 103.58
+            },
+            {
+              "word": "reports",
+              "start": 103.64,
+              "end": 104.12
+            },
+            {
+              "word": "to",
+              "start": 104.18,
+              "end": 104.32
+            },
+            {
+              "word": "understand",
+              "start": 104.4,
+              "end": 104.98
+            },
+            {
+              "word": "sales,",
+              "start": 105.08,
+              "end": 105.5
+            },
+            {
+              "word": "status,",
+              "start": 106.02,
+              "end": 106.5
+            },
+            {
+              "word": "confirmation,",
+              "start": 107.0,
+              "end": 107.7
+            },
+            {
+              "word": "and",
+              "start": 108.16,
+              "end": 108.3
+            },
+            {
+              "word": "what",
+              "start": 108.38,
+              "end": 108.6
+            },
+            {
+              "word": "to",
+              "start": 108.66,
+              "end": 108.8
+            },
+            {
+              "word": "follow",
+              "start": 108.92,
+              "end": 109.2
+            },
+            {
+              "word": "up",
+              "start": 109.3,
+              "end": 109.42
+            },
+            {
+              "word": "one",
+              "start": 109.72,
+              "end": 109.92
+            },
+            {
+              "word": "by",
+              "start": 109.96,
+              "end": 110.12
+            },
+            {
+              "word": "one.",
+              "start": 110.22,
+              "end": 110.42
+            }
+          ],
+          "sttText": "Use reports to understand sales, status, confirmation, and what to follow up one by one."
+        }
+      ]
+    },
+    {
+      "id": "09-outro",
+      "kind": "outro",
+      "chapterCut": 111.02,
+      "plannedEnd": 123.5,
+      "speechEnvelope": {
+        "start": 0.38,
+        "end": 12.86
+      },
+      "rawWavDuration": 13.12,
+      "speechDuration": 12.48,
+      "visualDuration": 12.48,
+      "gapAfter": 0.0,
+      "sourceWav": "audio/09-outro.wav",
+      "sttJson": "audio/09-outro_transcription_20261204_065552.json",
+      "audioTrimmedToSpeechEnvelope": "tmp-measured-audio/09-outro-speech-48k.wav",
+      "beats": [
+        {
+          "id": "09-a",
+          "text": "Designed and developed by MyDesignNexus.",
+          "onScreen": "credit",
+          "cue": "credit line appears",
+          "plannedStart": 106.5,
+          "start": 111.02,
+          "end": 113.6,
+          "measuredStartInChapter": 0.0,
+          "measuredEndInChapter": 2.58,
+          "wordTimestamps": [
+            {
+              "word": "Designed",
+              "start": 111.02,
+              "end": 111.46
+            },
+            {
+              "word": "and",
+              "start": 111.5,
+              "end": 111.62
+            },
+            {
+              "word": "developed",
+              "start": 111.66,
+              "end": 112.18
+            },
+            {
+              "word": "by",
+              "start": 112.28,
+              "end": 112.44
+            },
+            {
+              "word": "mydesignnexus.",
+              "start": 112.52,
+              "end": 113.6
+            }
+          ],
+          "sttText": "Designed and developed by mydesignnexus."
+        },
+        {
+          "id": "09-b",
+          "text": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "onScreen": "contactPill",
+          "cue": "contact pill appears and holds",
+          "plannedStart": 109.0,
+          "start": 114.2,
+          "end": 123.5,
+          "measuredStartInChapter": 3.18,
+          "measuredEndInChapter": 12.48,
+          "wordTimestamps": [
+            {
+              "word": "Contact",
+              "start": 114.2,
+              "end": 114.64
+            },
+            {
+              "word": "us",
+              "start": 114.72,
+              "end": 114.84
+            },
+            {
+              "word": "on",
+              "start": 114.88,
+              "end": 115.02
+            },
+            {
+              "word": "WhatsApp",
+              "start": 115.08,
+              "end": 115.64
+            },
+            {
+              "word": "at",
+              "start": 116.08,
+              "end": 116.24
+            },
+            {
+              "word": "+91",
+              "start": 116.54,
+              "end": 117.18
+            },
+            {
+              "word": "8861",
+              "start": 118.02,
+              "end": 119.12
+            },
+            {
+              "word": "241984",
+              "start": 119.8,
+              "end": 121.52
+            },
+            {
+              "word": "to",
+              "start": 121.9,
+              "end": 121.98
+            },
+            {
+              "word": "get",
+              "start": 122.02,
+              "end": 122.2
+            },
+            {
+              "word": "started",
+              "start": 122.3,
+              "end": 122.68
+            },
+            {
+              "word": "free",
+              "start": 122.94,
+              "end": 123.14
+            },
+            {
+              "word": "today",
+              "start": 123.22,
+              "end": 123.5
+            }
+          ],
+          "sttText": "Contact us on WhatsApp at +91 8861 241984 to get started free today"
+        }
+      ]
+    }
+  ],
+  "renderRules": {
+    "chapterCut": "land on first measured word after lead-in trim",
+    "headline": "rise over 0.4 seconds with power3.out",
+    "bullets": "fade and translate y=12px when phrase begins",
+    "highlight": "appear with final clause",
+    "browserFrame": "scale 0.98 to 1.0 over each chapter",
+    "transition": "hard cuts with measured 0.6s hold between chapters",
+    "reducedMotion": "set all nonessential durations to zero"
+  }
+}

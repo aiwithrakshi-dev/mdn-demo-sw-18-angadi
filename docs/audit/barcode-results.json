@@ -1,0 +1,29 @@
+[
+  {
+    "artifact": "/tmp/angadi-barcode/label-page.png",
+    "decoded": [
+      {
+        "format": "Code 128",
+        "text": "AN-9274746-9D56"
+      }
+    ]
+  },
+  {
+    "artifact": "/tmp/angadi-barcode/slip-page.png",
+    "decoded": [
+      {
+        "format": "Code 128",
+        "text": "AN-9274746-9D56"
+      }
+    ]
+  },
+  {
+    "artifact": "docs/audit/extended-qr.png",
+    "decoded": [
+      {
+        "format": "QR Code",
+        "text": "http://localhost:3000/s/mysurusilk"
+      }
+    ]
+  }
+]

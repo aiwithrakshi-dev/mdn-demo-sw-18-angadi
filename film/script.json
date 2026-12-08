@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "title": "Angadi product film",
+  "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+  "format": { "width": 1920, "height": 1080, "fps": 30, "targetDurationSeconds": 120 },
+  "narration": {
+    "voiceName": "en-in-storyteller-1",
+    "languageCode": "en-IN",
+    "style": "warm and calm",
+    "targetWordsPerMinute": 140,
+    "generation": "Manus generate_speech; one WAV per beat at 48 kHz; no external voice or paid provider"
+  },
+  "chapters": [
+    {
+      "id": "01-introduction",
+      "counter": "01 / 08",
+      "kind": "introduction",
+      "plannedStart": 0.0,
+      "plannedEnd": 12.0,
+      "eyebrow": "CHECKOUT FOR INSTAGRAM SELLERS",
+      "headline": "From 'price?' to packed, in one app.",
+      "subline": "A clear shop, a complete order, and a next step.",
+      "chips": ["Storefront · WhatsApp · UPI or COD", "Kannada · Hindi · English", "Labels & tracking"],
+      "route": "/app",
+      "actions": ["show Today dashboard", "pop callout: Your shop link, ready for your bio"],
+      "beats": [
+        { "id": "01-a", "text": "Welcome to Angadi, the simple way for Instagram sellers to take orders on WhatsApp.", "onScreen": "headline", "cue": "chapter cut + headline rise", "plannedStart": 0.0 },
+        { "id": "01-b", "text": "Turn a bio visit into a clear shop, a complete order, and a next step. See the work clearly, from first tap to final follow-up.", "onScreen": "callout", "cue": "callout card pops", "plannedStart": 6.7 }
+      ]
+    },
+    {
+      "id": "02-storefront",
+      "counter": "02 / 08",
+      "kind": "feature",
+      "plannedStart": 12.0,
+      "plannedEnd": 25.5,
+      "eyebrow": "YOUR STOREFRONT",
+      "headline": "A shop link for your bio in minutes",
+      "bullets": ["Collections and variants", "Prices, policies, delivery terms", "Bio, product links, and story QR"],
+      "highlight": { "title": "Opens instantly from Instagram", "subline": "Your shop link, ready to share" },
+      "route": "/s/mysurusilk",
+      "actions": ["open storefront", "show product and policy details"],
+      "beats": [
+        { "id": "02-a", "text": "A storefront link gives your products a home beyond the feed.", "onScreen": "headline", "cue": "storefront route visible", "plannedStart": 12.0 },
+        { "id": "02-b", "text": "Share collections, variants, prices, policies, and delivery terms in one fast page. Share it from your bio, product links, or a story QR.", "onScreen": "bullets", "cue": "bullets reveal in order", "plannedStart": 17.8 }
+      ]
+    },
+    {
+      "id": "03-reply-kit",
+      "counter": "03 / 08",
+      "kind": "feature",
+      "plannedStart": 25.5,
+      "plannedEnd": 39.0,
+      "eyebrow": "REPLY KIT",
+      "headline": "Answer \"price?\" in one tap",
+      "bullets": ["Saved replies in three languages", "Product link stays attached", "English, Kannada, and Hindi ready"],
+      "highlight": { "title": "Replies with the right link", "subline": "Copy once, continue the conversation" },
+      "route": "/app/replies",
+      "actions": ["open reply kit", "show simulated inbox keyword reply"],
+      "beats": [
+        { "id": "03-a", "text": "When someone asks price, the reply kit keeps the answer ready.", "onScreen": "headline", "cue": "reply kit route visible", "plannedStart": 25.5 },
+        { "id": "03-b", "text": "Choose the product link, copy the saved reply, and continue the conversation without losing context. English, Kannada, and Hindi stay ready.", "onScreen": "bullets", "cue": "copy action + inbox thread", "plannedStart": 31.2 }
+      ]
+    },
+    {
+      "id": "04-checkout-whatsapp",
+      "counter": "04 / 08",
+      "kind": "feature",
+      "plannedStart": 39.0,
+      "plannedEnd": 52.5,
+      "eyebrow": "CHECKOUT TO WHATSAPP",
+      "headline": "Orders arrive complete on WhatsApp",
+      "bullets": ["Name, phone, and address", "Every charge shown upfront", "Full summary ready to send"],
+      "highlight": { "title": "Every charge shown upfront", "subline": "No hidden charge after place order" },
+      "route": "/s/mysurusilk/checkout",
+      "actions": ["show checkout charges", "open click-to-chat handoff"],
+      "beats": [
+        { "id": "04-a", "text": "Checkout shows the full total before the buyer places the order.", "onScreen": "headline", "cue": "charges summary visible", "plannedStart": 39.0 },
+        { "id": "04-b", "text": "Then the complete summary is ready to send to WhatsApp, with no hidden charge.", "onScreen": "highlight", "cue": "click-to-chat handoff", "plannedStart": 45.4 }
+      ]
+    },
+    {
+      "id": "05-pay-confirm",
+      "counter": "05 / 08",
+      "kind": "feature",
+      "plannedStart": 52.5,
+      "plannedEnd": 66.0,
+      "eyebrow": "PAY OR CONFIRM",
+      "headline": "Fewer fake orders, no middleman",
+      "bullets": ["Direct UPI to the seller", "COD with buyer confirmation", "Status stays clear"],
+      "highlight": { "title": "UPI to you, COD confirmed", "subline": "Angadi never moves or holds money" },
+      "route": "/o/demo-order-token",
+      "actions": ["show UPI details", "show COD confirm button"],
+      "beats": [
+        { "id": "05-a", "text": "Choose direct UPI to the seller, or cash on delivery with buyer confirmation.", "onScreen": "headline", "cue": "payment choice visible", "plannedStart": 52.5 },
+        { "id": "05-b", "text": "Angadi records the status, while money stays between buyer and seller.", "onScreen": "highlight", "cue": "status changes, no payment claim", "plannedStart": 59.0 }
+      ]
+    },
+    {
+      "id": "06-order-board",
+      "counter": "06 / 08",
+      "kind": "feature",
+      "plannedStart": 66.0,
+      "plannedEnd": 79.5,
+      "eyebrow": "ORDER BOARD",
+      "headline": "Every order, every status",
+      "bullets": ["New to Confirmed", "Packed and shipped in batches", "Next action for the team"],
+      "highlight": { "title": "Packed and shipped in batches", "subline": "Move work forward with confidence" },
+      "route": "/app/orders",
+      "actions": ["show order board", "move a real seeded order"],
+      "beats": [
+        { "id": "06-a", "text": "The order board keeps New, Confirmed, Packed, and Shipped together.", "onScreen": "headline", "cue": "columns settle into view", "plannedStart": 66.0 },
+        { "id": "06-b", "text": "Move work forward in batches, with the next action visible to the team.", "onScreen": "highlight", "cue": "batch action anchor", "plannedStart": 72.4 }
+      ]
+    },
+    {
+      "id": "07-labels-tracking",
+      "counter": "07 / 08",
+      "kind": "feature",
+      "plannedStart": 79.5,
+      "plannedEnd": 93.0,
+      "eyebrow": "LABELS & TRACKING",
+      "headline": "Print labels, share tracking",
+      "bullets": ["Courier and tracking entry", "Private buyer order link", "No buyer account needed"],
+      "highlight": { "title": "Buyers track on their own link", "subline": "Clear status after shipping" },
+      "route": "/app/shipping",
+      "actions": ["show label preview", "enter tracking, open buyer link"],
+      "beats": [
+        { "id": "07-a", "text": "Print a label, add the courier and tracking number, and share the private order link.", "onScreen": "headline", "cue": "label and tracking fields", "plannedStart": 79.5 },
+        { "id": "07-b", "text": "Buyers can follow delivery without creating an account.", "onScreen": "highlight", "cue": "buyer order page", "plannedStart": 87.0 }
+      ]
+    },
+    {
+      "id": "08-repeat-buyers",
+      "counter": "08 / 08",
+      "kind": "feature",
+      "plannedStart": 93.0,
+      "plannedEnd": 106.5,
+      "eyebrow": "REPEAT BUYERS",
+      "headline": "Know who buys again",
+      "bullets": ["Phone-matched order history", "Repeat buyer badge", "Reports for one-by-one follow-up"],
+      "highlight": { "title": "Follow up one by one", "subline": "Understand sales and repeat orders" },
+      "route": "/app/customers",
+      "actions": ["show repeat buyer", "show reports summary"],
+      "beats": [
+        { "id": "08-a", "text": "Customers are matched by phone, so delivered history can show repeat buyers.", "onScreen": "headline", "cue": "repeat badge visible", "plannedStart": 93.0 },
+        { "id": "08-b", "text": "Use reports to understand sales, status, confirmation, and what to follow up one by one.", "onScreen": "highlight", "cue": "reports route visible", "plannedStart": 99.4 }
+      ]
+    },
+    {
+      "id": "09-outro",
+      "counter": "",
+      "kind": "outro",
+      "plannedStart": 106.5,
+      "plannedEnd": 120.0,
+      "eyebrow": "",
+      "headline": "From price? to packed.",
+      "subline": "Sarees · Bakes · Jewellery · Anything you sell | Kannada · Hindi · English",
+      "contactPill": "WhatsApp Contact: +91 8861 241984 · Start Free Today",
+      "beats": [
+        { "id": "09-a", "text": "Designed and developed by MyDesignNexus.", "onScreen": "credit", "cue": "credit line appears", "plannedStart": 106.5 },
+        { "id": "09-b", "text": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.", "onScreen": "contactPill", "cue": "contact pill appears and holds", "plannedStart": 109.0 }
+      ]
+    }
+  ]
+}

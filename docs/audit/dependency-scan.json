@@ -1,0 +1,5 @@
+{
+  "packageNamesChecked": 107,
+  "prohibitedDependencies": [],
+  "sourceNote": "Managed MySQL, object storage and direct UPI/COD; simulated adapters have no real external messaging/payment integrations. Root dependency scan only, not a full deployed artifact security scan."
+}

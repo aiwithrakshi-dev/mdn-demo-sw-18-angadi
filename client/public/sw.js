@@ -1,0 +1,10 @@
+/*! Angadi · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ · mydesignnexus */
+const VERSION='angadi-v1';const SHELL=VERSION+'-shell';const DATA=VERSION+'-seller';
+self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(['/app','/favicon.svg','/manifest.webmanifest'])).then(()=>self.skipWaiting())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('angadi-')&&!k.startsWith(VERSION)).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('message',event=>{if(event.data?.type==='CLEAR_SELLER_CACHE')event.waitUntil(caches.delete(DATA));});
+self.addEventListener('fetch',event=>{const request=event.request;const url=new URL(request.url);if(url.origin!==location.origin||request.method!=='GET')return;
+const sellerData=/^\/api\/v1\/(auth\/me|orders(?:\/\d+)?|dashboard|products|collections)$/.test(url.pathname);if(sellerData){event.respondWith(fetch(request).then(async response=>{if(response.ok){const cache=await caches.open(DATA);await cache.put(request,response.clone());}if(response.status===401||response.status===403)await caches.delete(DATA);return response;}).catch(async()=>{const cached=await caches.match(request);return cached||new Response(JSON.stringify({error:{code:'OFFLINE',message:'This view has not been saved for offline use. Reconnect and open it once.'}}),{status:503,headers:{'Content-Type':'application/json'}});}));return;}
+if(request.mode==='navigate'&&url.pathname.startsWith('/app')){event.respondWith(fetch(request).then(async response=>{if(response.ok){const cache=await caches.open(SHELL);await cache.put('/app',response.clone());}return response;}).catch(()=>caches.match('/app')));return;}
+if(/\.(?:js|css|woff2|svg|webp|png)$/.test(url.pathname)&&!url.pathname.startsWith('/api/'))event.respondWith(caches.match(request).then(cached=>cached||fetch(request).then(async response=>{if(response.ok&&response.type==='basic'){const cache=await caches.open(SHELL);await cache.put(request,response.clone());}return response;})));
+});

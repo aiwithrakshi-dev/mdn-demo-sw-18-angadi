@@ -1,0 +1,62 @@
+{
+  "title": "The Angadi product walkthrough",
+  "playbackEnabled": true,
+  "syncPassed": false,
+  "status": "preview",
+  "duration": 123.5,
+  "mp4": "/manus-storage/public/angadi-product-film-1080p_5d4b2973.mp4",
+  "mp4_720": "/manus-storage/public/angadi-product-film-720p_0d5477e2.mp4",
+  "webm": "/manus-storage/public/angadi-product-film-1080p_d4786927.webm",
+  "poster": "/manus-storage/public/poster_511e231d.webp",
+  "captions": "/manus-storage/public/captions.en_e72e2add.vtt",
+  "chapters": "/manus-storage/public/chapters_f228e09a.vtt",
+  "chapterList": [
+    {
+      "id": "01-introduction",
+      "name": "Introduction",
+      "time": 0.0
+    },
+    {
+      "id": "02-storefront",
+      "name": "Your storefront",
+      "time": 17.38
+    },
+    {
+      "id": "03-reply-kit",
+      "name": "Reply kit",
+      "time": 35.14
+    },
+    {
+      "id": "04-checkout-whatsapp",
+      "name": "Checkout to WhatsApp",
+      "time": 50.58
+    },
+    {
+      "id": "05-pay-confirm",
+      "name": "Pay or confirm",
+      "time": 62.18
+    },
+    {
+      "id": "06-order-board",
+      "name": "Order board",
+      "time": 73.78
+    },
+    {
+      "id": "07-labels-tracking",
+      "name": "Labels & tracking",
+      "time": 85.38
+    },
+    {
+      "id": "08-repeat-buyers",
+      "name": "Repeat buyers",
+      "time": 96.98
+    },
+    {
+      "id": "09-outro",
+      "name": "Contact",
+      "time": 111.02
+    }
+  ],
+  "credit": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+  "note": "Playback enabled at user request on 4 December 2026. This is not a full film sync or coverage approval."
+}

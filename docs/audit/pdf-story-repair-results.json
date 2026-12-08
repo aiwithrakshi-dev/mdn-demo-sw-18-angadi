@@ -1,0 +1,106 @@
+{
+  "status": "pass",
+  "checkedAt": "2026-12-04T07:56:44.446Z",
+  "runtime": {
+    "apiBase": "http://localhost:3000",
+    "authenticatedWith": "existing Playwright storage state",
+    "storageStatePath": "/tmp/ag-ui-state.json",
+    "previewOrigin": "https://8328-inhxudxwsbunwvtod0dhp-bdb27afb.sg2.manus.computer",
+    "sourceOrGitChanged": false,
+    "published": false,
+    "loginOrLogoutPerformed": false
+  },
+  "fixture": {
+    "kind": "existing fictional seller order and product",
+    "orderStatus": "packed",
+    "paymentMethod": "cod",
+    "paymentStatus": "awaiting",
+    "productTitle": "Rosewood cotton blouse",
+    "productPricePaise": 179900,
+    "buyerPrivateDataIncluded": false
+  },
+  "managedImageProof": {
+    "method": "storageGetSignedUrl followed by direct managed signed-URL fetch",
+    "keyClass": "approved public async-images product asset",
+    "status": 200,
+    "contentType": "image/webp",
+    "bytes": 664050,
+    "decodableWebp": true
+  },
+  "documents": {
+    "label": {
+      "endpoint": "GET /api/v1/orders/:id/label",
+      "apiStatus": 200,
+      "privateDocument": true,
+      "signedUrlReturned": true,
+      "signedDownloadStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 31595,
+      "pdfHeader": true,
+      "pages": 1,
+      "pageSize": "A6",
+      "page1HasFromBlock": true,
+      "page1HasDesignerCredit": false,
+      "barcode": {
+        "decoded": true,
+        "format": "Code 128",
+        "textMatchesApiOrderNumber": true
+      }
+    },
+    "packingSlip": {
+      "endpoint": "GET /api/v1/orders/:id/packing-slip",
+      "apiStatus": 200,
+      "privateDocument": true,
+      "signedUrlReturned": true,
+      "signedDownloadStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 38449,
+      "pdfHeader": true,
+      "pages": 1,
+      "pageSize": "A6",
+      "page1HasFromBlock": true,
+      "page1HasSection14Credit": true,
+      "codDueMarkerPresent": true,
+      "barcode": {
+        "decoded": true,
+        "format": "Code 128",
+        "textMatchesApiOrderNumber": true
+      }
+    }
+  },
+  "story": {
+    "endpoint": "POST /api/v1/share/story",
+    "apiStatus": 200,
+    "productIdUsed": "existing product fixture",
+    "contentType": "image/png",
+    "width": 1080,
+    "height": 1920,
+    "responseUrlIsPublicManusStoragePath": true,
+    "publicPathPrefix": "/manus-storage/public/",
+    "previewGatewayFetchStatus": 200,
+    "previewGatewayContentType": "image/png",
+    "previewGatewayBytes": 1250210,
+    "visualInspection": {
+      "realManagedProductPhotoVisible": true,
+      "titleVisible": "Rosewood cotton blouse",
+      "priceVisible": "₹1,799.00",
+      "shopNameVisible": true,
+      "wrappedHttpsProductLinkVisible": true,
+      "watermarkVisible": true,
+      "buyerPrivateDataVisible": false
+    }
+  },
+  "savedArtifacts": {
+    "officialLabel": "docs/sample-label.pdf",
+    "officialPackingSlip": "docs/sample-packing-slip.pdf",
+    "storyEvidence": "docs/audit/story-storage-fixed.png",
+    "audit": "docs/audit/pdf-story-repair-results.json",
+    "originalOfficialSamplesBackup": "/tmp/ag-pdf-story-originals/"
+  },
+  "scopeNotes": [
+    "The saved official PDFs are fresh API endpoint outputs; the originals were backed up under /tmp before replacement.",
+    "The earlier standalone one-page/three-page render and barcode checks remain standalone evidence; this run adds live API evidence for the one-item seeded order.",
+    "The full SSRF/arbitrary-remote, timeout/oversize, and authorized-private-upload rejection matrix was not run.",
+    "A separate paid-vs-due live fixture comparison was not run; this live document fixture is COD awaiting payment and shows the due state."
+  ]
+}

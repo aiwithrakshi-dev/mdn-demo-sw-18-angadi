@@ -1,0 +1,61 @@
+{
+  "scope": "Landing embed playback only; not full film-content acceptance",
+  "results": [
+    {
+      "width": 1440,
+      "status": "PASS",
+      "immediatelyAfterHero": true,
+      "noMediaDownloadBeforePlay": true,
+      "heroButtonFocusesPlay": true,
+      "playback": {
+        "width": 1920,
+        "height": 1080,
+        "duration": 123.528,
+        "currentTime": 0.318961,
+        "paused": false,
+        "controls": true,
+        "playsInline": true,
+        "preload": "none",
+        "autoplay": false,
+        "source": "/manus-storage/public/angadi-product-film-1080p_d4786927.webm",
+        "captions": {
+          "mode": "showing",
+          "cues": 18
+        },
+        "chaptersTrack": true
+      },
+      "chapterSeek": "PASS",
+      "transcriptSections": 9,
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "status": "PASS",
+      "immediatelyAfterHero": true,
+      "noMediaDownloadBeforePlay": true,
+      "heroButtonFocusesPlay": true,
+      "playback": {
+        "width": 1280,
+        "height": 720,
+        "duration": 123.5,
+        "currentTime": 0.320085,
+        "paused": false,
+        "controls": true,
+        "playsInline": true,
+        "preload": "none",
+        "autoplay": false,
+        "source": "/manus-storage/public/angadi-product-film-720p_0d5477e2.mp4",
+        "captions": {
+          "mode": "showing",
+          "cues": 18
+        },
+        "chaptersTrack": true
+      },
+      "chapterSeek": "PASS",
+      "transcriptSections": 9,
+      "overflow": false,
+      "errors": []
+    }
+  ]
+}

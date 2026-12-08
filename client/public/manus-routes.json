@@ -1,0 +1,121 @@
+{
+  "routes": [
+    {
+      "path": "/"
+    },
+    {
+      "path": "/login"
+    },
+    {
+      "path": "/signup"
+    },
+    {
+      "path": "/forgot-password"
+    },
+    {
+      "path": "/reset-password/:token"
+    },
+    {
+      "path": "/invite/:token"
+    },
+    {
+      "path": "/s/:slug"
+    },
+    {
+      "path": "/s/:slug/p/:product"
+    },
+    {
+      "path": "/s/:slug/c/:collection"
+    },
+    {
+      "path": "/s/:slug/cart"
+    },
+    {
+      "path": "/s/:slug/checkout"
+    },
+    {
+      "path": "/s/:slug/policies"
+    },
+    {
+      "path": "/o/:token"
+    },
+    {
+      "path": "/guides"
+    },
+    {
+      "path": "/privacy"
+    },
+    {
+      "path": "/terms"
+    },
+    {
+      "path": "/app"
+    },
+    {
+      "path": "/app/orders"
+    },
+    {
+      "path": "/app/orders/:id"
+    },
+    {
+      "path": "/app/products"
+    },
+    {
+      "path": "/app/products/:id"
+    },
+    {
+      "path": "/app/collections"
+    },
+    {
+      "path": "/app/inbox"
+    },
+    {
+      "path": "/app/replies"
+    },
+    {
+      "path": "/app/customers"
+    },
+    {
+      "path": "/app/customers/:id"
+    },
+    {
+      "path": "/app/shipping"
+    },
+    {
+      "path": "/app/reports"
+    },
+    {
+      "path": "/app/share"
+    },
+    {
+      "path": "/app/team"
+    },
+    {
+      "path": "/app/design-system"
+    },
+    {
+      "path": "/app/about"
+    },
+    {
+      "path": "/app/settings/:section"
+    },
+    {
+      "path": "/admin"
+    },
+    {
+      "path": "/admin/sellers"
+    },
+    {
+      "path": "/admin/templates"
+    },
+    {
+      "path": "/admin/watermark"
+    },
+    {
+      "path": "/admin/users"
+    },
+    {
+      "path": "/admin/system"
+    }
+  ]
+}

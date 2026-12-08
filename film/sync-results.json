@@ -1,0 +1,651 @@
+{
+  "status": "BLOCKED",
+  "overallRelease": "NOT_APPROVED",
+  "scope": "Original film render only; corrected rerender must be checked separately",
+  "finalStt": {
+    "path": "/home/ubuntu/angadi/film/output/angadi-product-film-1080p_transcription_20261204_074047.json",
+    "durationSeconds": 123.5,
+    "language": "eng",
+    "referenceTokenCount": 256,
+    "hypothesisTokenCount": 248,
+    "editDistance": 18,
+    "werPercent": 7.031,
+    "gate": "FAIL \u2014 strict threshold <5%; direct token comparison, punctuation/case ignored, numeric spelling not silently normalized"
+  },
+  "chapterCutChecks": [
+    {
+      "chapter": "01-introduction",
+      "chapterCutSeconds": 0.0,
+      "finalSttFirstWordSeconds": 0.02,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "02-storefront",
+      "chapterCutSeconds": 17.38,
+      "finalSttFirstWordSeconds": 17.4,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "03-reply-kit",
+      "chapterCutSeconds": 35.14,
+      "finalSttFirstWordSeconds": 35.16,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "04-checkout-whatsapp",
+      "chapterCutSeconds": 50.58,
+      "finalSttFirstWordSeconds": 50.6,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "05-pay-confirm",
+      "chapterCutSeconds": 62.18,
+      "finalSttFirstWordSeconds": 62.2,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "06-order-board",
+      "chapterCutSeconds": 73.78,
+      "finalSttFirstWordSeconds": 73.78,
+      "audioOffsetMs": 0.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "07-labels-tracking",
+      "chapterCutSeconds": 85.38,
+      "finalSttFirstWordSeconds": 85.4,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "08-repeat-buyers",
+      "chapterCutSeconds": 96.98,
+      "finalSttFirstWordSeconds": 97,
+      "audioOffsetMs": 20.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    },
+    {
+      "chapter": "09-outro",
+      "chapterCutSeconds": 111.02,
+      "finalSttFirstWordSeconds": 111.02,
+      "audioOffsetMs": 0.0,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 chapter content not visually validated as real UI"
+    }
+  ],
+  "beats": [
+    {
+      "beat": "01-a",
+      "chapter": "01-introduction",
+      "kind": "introduction",
+      "onScreen": "headline",
+      "cue": "chapter cut + headline rise",
+      "timelineBeatStartSeconds": 0.0,
+      "timelineBeatEndSeconds": 5.86,
+      "finalSttFirstWordSeconds": 0.02,
+      "finalSttLastWordSeconds": 5.86,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "01-b",
+      "chapter": "01-introduction",
+      "kind": "introduction",
+      "onScreen": "callout",
+      "cue": "callout card pops",
+      "timelineBeatStartSeconds": 6.82,
+      "timelineBeatEndSeconds": 16.78,
+      "finalSttFirstWordSeconds": 6.82,
+      "finalSttLastWordSeconds": 16.78,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "02-a",
+      "chapter": "02-storefront",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "storefront route visible",
+      "timelineBeatStartSeconds": 17.38,
+      "timelineBeatEndSeconds": 21.72,
+      "finalSttFirstWordSeconds": 17.4,
+      "finalSttLastWordSeconds": 21.76,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 3.039,
+          "name": "add product to bag",
+          "evidence": "real product detail click \u2192 Add to bag; bag count 1",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "02-b",
+      "chapter": "02-storefront",
+      "kind": "feature",
+      "onScreen": "bullets",
+      "cue": "bullets reveal in order",
+      "timelineBeatStartSeconds": 22.4,
+      "timelineBeatEndSeconds": 34.54,
+      "finalSttFirstWordSeconds": 22.4,
+      "finalSttLastWordSeconds": 34.52,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 3.039,
+          "name": "add product to bag",
+          "evidence": "real product detail click \u2192 Add to bag; bag count 1",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "03-a",
+      "chapter": "03-reply-kit",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "reply kit route visible",
+      "timelineBeatStartSeconds": 35.14,
+      "timelineBeatEndSeconds": 39.54,
+      "finalSttFirstWordSeconds": 35.16,
+      "finalSttLastWordSeconds": 39.58,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 6.153,
+          "name": "copy saved reply",
+          "evidence": "real reply-kit thread selected; saved reply text copied and clipboard-verified (54 chars)",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "03-b",
+      "chapter": "03-reply-kit",
+      "kind": "feature",
+      "onScreen": "bullets",
+      "cue": "copy action + inbox thread",
+      "timelineBeatStartSeconds": 40.22,
+      "timelineBeatEndSeconds": 49.98,
+      "finalSttFirstWordSeconds": 40.22,
+      "finalSttLastWordSeconds": 49.98,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 6.153,
+          "name": "copy saved reply",
+          "evidence": "real reply-kit thread selected; saved reply text copied and clipboard-verified (54 chars)",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "04-a",
+      "chapter": "04-checkout-whatsapp",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "charges summary visible",
+      "timelineBeatStartSeconds": 50.58,
+      "timelineBeatEndSeconds": 54.58,
+      "finalSttFirstWordSeconds": 50.6,
+      "finalSttLastWordSeconds": 54.64,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 5.235,
+          "name": "fill checkout and resolve quote",
+          "evidence": "real form fields filled, COD selected, server quote total \u20b91,489",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "04-b",
+      "chapter": "04-checkout-whatsapp",
+      "kind": "feature",
+      "onScreen": "highlight",
+      "cue": "click-to-chat handoff",
+      "timelineBeatStartSeconds": 55.4,
+      "timelineBeatEndSeconds": 60.74,
+      "finalSttFirstWordSeconds": 55.4,
+      "finalSttLastWordSeconds": 60.72,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 5.235,
+          "name": "fill checkout and resolve quote",
+          "evidence": "real form fields filled, COD selected, server quote total \u20b91,489",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "05-a",
+      "chapter": "05-pay-confirm",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "payment choice visible",
+      "timelineBeatStartSeconds": 62.18,
+      "timelineBeatEndSeconds": 66.94,
+      "finalSttFirstWordSeconds": 62.2,
+      "finalSttLastWordSeconds": 66.96,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 7.081,
+          "name": "confirm COD order",
+          "evidence": "real private order AN-8902609-D338 confirmed by buyer action",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 7.233,
+          "name": "confirm COD order",
+          "evidence": "real private order AN-9120169-5993 confirmed by buyer action",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "05-b",
+      "chapter": "05-pay-confirm",
+      "kind": "feature",
+      "onScreen": "highlight",
+      "cue": "status changes, no payment claim",
+      "timelineBeatStartSeconds": 67.54,
+      "timelineBeatEndSeconds": 71.98,
+      "finalSttFirstWordSeconds": 67.54,
+      "finalSttLastWordSeconds": 71.96,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 7.081,
+          "name": "confirm COD order",
+          "evidence": "real private order AN-8902609-D338 confirmed by buyer action",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 7.233,
+          "name": "confirm COD order",
+          "evidence": "real private order AN-9120169-5993 confirmed by buyer action",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "06-a",
+      "chapter": "06-order-board",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "columns settle into view",
+      "timelineBeatStartSeconds": 73.78,
+      "timelineBeatEndSeconds": 78.64,
+      "finalSttFirstWordSeconds": 73.78,
+      "finalSttLastWordSeconds": 78.64,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 10.159,
+          "name": "move confirmed order to packed",
+          "evidence": "real order AN-8902609-D338 moved by order-board control; Packed column verified",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 13.641,
+          "name": "pack two confirmed orders as a batch",
+          "evidence": "confirmed filter, two real orders selected, Pack selected POST /orders/batch/status succeeded, and AN-9120169-5993 verified in Packed view",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "06-b",
+      "chapter": "06-order-board",
+      "kind": "feature",
+      "onScreen": "highlight",
+      "cue": "batch action anchor",
+      "timelineBeatStartSeconds": 79.64,
+      "timelineBeatEndSeconds": 84.1,
+      "finalSttFirstWordSeconds": 79.64,
+      "finalSttLastWordSeconds": 84.1,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 10.159,
+          "name": "move confirmed order to packed",
+          "evidence": "real order AN-8902609-D338 moved by order-board control; Packed column verified",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 13.641,
+          "name": "pack two confirmed orders as a batch",
+          "evidence": "confirmed filter, two real orders selected, Pack selected POST /orders/batch/status succeeded, and AN-9120169-5993 verified in Packed view",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "07-a",
+      "chapter": "07-labels-tracking",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "label and tracking fields",
+      "timelineBeatStartSeconds": 85.38,
+      "timelineBeatEndSeconds": 90.82,
+      "finalSttFirstWordSeconds": 85.4,
+      "finalSttLastWordSeconds": 90.82,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 7.431,
+          "name": "save courier tracking",
+          "evidence": "real order id 60008; India Post tracking saved and shipment list refreshed",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 7.222,
+          "name": "save courier tracking",
+          "evidence": "real order id 60011; India Post tracking saved and shipment list refreshed",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "07-b",
+      "chapter": "07-labels-tracking",
+      "kind": "feature",
+      "onScreen": "highlight",
+      "cue": "buyer order page",
+      "timelineBeatStartSeconds": 91.62,
+      "timelineBeatEndSeconds": 94.92,
+      "finalSttFirstWordSeconds": 91.62,
+      "finalSttLastWordSeconds": 94.92,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 7.431,
+          "name": "save courier tracking",
+          "evidence": "real order id 60008; India Post tracking saved and shipment list refreshed",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 7.222,
+          "name": "save courier tracking",
+          "evidence": "real order id 60011; India Post tracking saved and shipment list refreshed",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "08-a",
+      "chapter": "08-repeat-buyers",
+      "kind": "feature",
+      "onScreen": "headline",
+      "cue": "repeat badge visible",
+      "timelineBeatStartSeconds": 96.98,
+      "timelineBeatEndSeconds": 102.48,
+      "finalSttFirstWordSeconds": 97,
+      "finalSttLastWordSeconds": 102.48,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 4.129,
+          "name": "open customer history and reports",
+          "evidence": "customer detail Customers opened, then real Reports navigation verified",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 4.151,
+          "name": "open customer history and reports",
+          "evidence": "customer detail Customers opened, then real Reports navigation verified",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "08-b",
+      "chapter": "08-repeat-buyers",
+      "kind": "feature",
+      "onScreen": "highlight",
+      "cue": "reports route visible",
+      "timelineBeatStartSeconds": 103.38,
+      "timelineBeatEndSeconds": 110.42,
+      "finalSttFirstWordSeconds": 103.4,
+      "finalSttLastWordSeconds": 110.4,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [
+        {
+          "sourceRelativeSeconds": 4.129,
+          "name": "open customer history and reports",
+          "evidence": "customer detail Customers opened, then real Reports navigation verified",
+          "verified": true
+        },
+        {
+          "sourceRelativeSeconds": 4.151,
+          "name": "open customer history and reports",
+          "evidence": "customer detail Customers opened, then real Reports navigation verified",
+          "verified": true
+        }
+      ],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "09-a",
+      "chapter": "09-outro",
+      "kind": "outro",
+      "onScreen": "credit",
+      "cue": "credit line appears",
+      "timelineBeatStartSeconds": 111.02,
+      "timelineBeatEndSeconds": 113.6,
+      "finalSttFirstWordSeconds": 111.02,
+      "finalSttLastWordSeconds": 113.6,
+      "finalSttAudioOffsetMs": 0.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    },
+    {
+      "beat": "09-b",
+      "chapter": "09-outro",
+      "kind": "outro",
+      "onScreen": "contactPill",
+      "cue": "contact pill appears and holds",
+      "timelineBeatStartSeconds": 114.2,
+      "timelineBeatEndSeconds": 123.5,
+      "finalSttFirstWordSeconds": 114.22,
+      "finalSttLastWordSeconds": 123.46,
+      "finalSttAudioOffsetMs": 20.0,
+      "pictureOffsetMs": null,
+      "pictureStatus": "UNVERIFIED / FAIL \u2014 original render has blank browser pane or placeholder; no UI/action timing can be claimed",
+      "sourceActionLog": [],
+      "actionTimingStatus": "NOT WORD-ALIGNED \u2014 capture-log times are relative to source clip and are not treated as final-film offsets"
+    }
+  ],
+  "visualEvidence": {
+    "sampledFrames": [
+      "10s",
+      "30s",
+      "60s",
+      "90s",
+      "115s"
+    ],
+    "directFindings": [
+      "10s: stylized empty browser and gradient phone placeholder",
+      "30s: storefront browser pane fully blank beige",
+      "60s: checkout browser pane fully blank beige",
+      "90s: shipping browser pane fully blank beige",
+      "115s: outro contact/credit card visible"
+    ],
+    "ocrStatus": "NOT RUN \u2014 tesseract unavailable; visible text checked by direct frame inspection and VLM review"
+  },
+  "artifactSha256": {
+    "output/angadi-product-film-1080p.mp4": "b59e163cde4083e4d43413e47e977d5d2298ea96abdac33cbf6a790c9ba7afff",
+    "output/clips/02-storefront.mp4": "7b72ea54ae8d38c06719013804ecaadd460c3bc939c415b30ecf11655331634e",
+    "output/clips/03-reply-kit.mp4": "1e057f613d3bee6f4156fdb99e96a4982124dccd803853a13f17ad6535dd200e",
+    "output/clips/04-checkout-whatsapp.mp4": "11eed2c80d9c64fdd7d09b631bc8904bc42c8889b9c4dd40e39a186d8df3fa54",
+    "output/clips/05-pay-confirm.mp4": "d742099044dc383e1f75890fd8252b4d681f9eb13eb4da69b44605c5393ff4cd",
+    "output/clips/06-order-board.mp4": "b4068e89f87d63ea98a859db62d93a7f2deadb4757bd1e8ac777d3889e47ca61",
+    "output/clips/07-labels-tracking.mp4": "6584ba47265cf3f9a9df264ebba626bffa0ac215eb1156a91cddefd20645d1d1",
+    "output/clips/08-repeat-buyers.mp4": "4a81f82c583a528fdc825523fe68580ea949d3079b7f51f8045abdc2700a16b2"
+  },
+  "fatalFindings": [
+    "Original renderer sets clip/poster to clips/id.mp4 and captures/id.png at render.mjs:114 while the HTTP server resolves under film root; authentic assets are under film/public/clips and film/public/captures. Resulting original master shows blank browser panes, not real UI.",
+    "The intro phone is a stylized gradient placeholder, not a real product capture.",
+    "Feature claims/actions cannot pass visual understanding or click/highlight timing gates on this original render."
+  ],
+  "mediaMeasurements": {
+    "master": {
+      "path": "output/angadi-product-film-1080p.mp4",
+      "bytes": 4513835,
+      "durationSeconds": 123.5,
+      "width": 1920,
+      "height": 1080,
+      "nominalFps": "30/1",
+      "averageFps": "30/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "channels": 1,
+      "channelLayout": "mono",
+      "metadata": {
+        "title": "Angadi product film",
+        "artist": "mydesignnexus",
+        "comment": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/"
+      }
+    },
+    "featureClips": [
+      {
+        "id": "02-storefront",
+        "path": "output/clips/02-storefront.mp4",
+        "bytes": 720903,
+        "durationSeconds": 17.580333,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 32.569492
+      },
+      {
+        "id": "03-reply-kit",
+        "path": "output/clips/03-reply-kit.mp4",
+        "bytes": 694698,
+        "durationSeconds": 17.149667,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 33.046245
+      },
+      {
+        "id": "04-checkout-whatsapp",
+        "path": "output/clips/04-checkout-whatsapp.mp4",
+        "bytes": 789764,
+        "durationSeconds": 17.638997,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 32.373918
+      },
+      {
+        "id": "05-pay-confirm",
+        "path": "output/clips/05-pay-confirm.mp4",
+        "bytes": 781826,
+        "durationSeconds": 17.635313,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 32.612131
+      },
+      {
+        "id": "06-order-board",
+        "path": "output/clips/06-order-board.mp4",
+        "bytes": 755301,
+        "durationSeconds": 17.685667,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 32.32545
+      },
+      {
+        "id": "07-labels-tracking",
+        "path": "output/clips/07-labels-tracking.mp4",
+        "bytes": 750203,
+        "durationSeconds": 16.634,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 32.179319
+      },
+      {
+        "id": "08-repeat-buyers",
+        "path": "output/clips/08-repeat-buyers.mp4",
+        "bytes": 765733,
+        "durationSeconds": 16.634,
+        "width": 1920,
+        "height": 1080,
+        "nominalFps": "30/1",
+        "averageFps": 32.012584
+      }
+    ]
+  },
+  "audioMeasurement": {
+    "method": "ffmpeg loudnorm analysis on final master",
+    "inputIntegratedLUFS": -16.96,
+    "inputTruePeakDBTP": -1.31,
+    "inputLRA": 3.6,
+    "targetIntegratedLUFS": -16.0,
+    "targetTruePeakDBTP": -1.5,
+    "integratedGate": "PASS",
+    "truePeakGate": "FAIL"
+  }
+}

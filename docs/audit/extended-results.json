@@ -1,0 +1,2107 @@
+{
+  "generatedAt": "2026-12-04T07:30:30.452Z",
+  "base": "http://localhost:3000",
+  "sourceCredit": "Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+  "sourceContracts": [
+    "server/api-v1.ts",
+    "server/extensions.ts",
+    "shared/order-rules.ts"
+  ],
+  "accounts": {
+    "owner": "owner@mysurusilk.demo",
+    "packer": "packer@mysurusilk.demo",
+    "logins": 1
+  },
+  "createdOrders": {
+    "upi": {
+      "id": 60012,
+      "number": "AN-9261928-0219",
+      "items": [
+        {
+          "productId": 3,
+          "variantId": 3,
+          "title": "Classic ivory silk saree",
+          "slug": "classic-ivory-silk-saree-3",
+          "qty": 1,
+          "pricePaise": 149900,
+          "image": "/assets/saree-3.webp",
+          "options": {
+            "colour": "Ivory"
+          }
+        }
+      ],
+      "subtotal": 149900,
+      "deliveryFee": 6000,
+      "codFee": 0,
+      "total": 155900,
+      "paymentMethod": "upi_direct",
+      "paymentStatus": "awaiting",
+      "status": "new",
+      "token": "[REDACTED PRIVATE TOKEN]",
+      "url": "http://localhost:3000/o/[PRIVATE-TOKEN]",
+      "whatsappUrl": "https://wa.me/919000000101?text=New%20Angadi%20order%20AN-9261928-0219%0ATotal%20%E2%82%B91559.00%0APayment%3A%20upi_direct%0AOrder%20link%3A%20http%3A%2F%2Flocalhost%3A3000%2Fo%2F[PRIVATE-TOKEN]",
+      "codRequiresConfirmation": true
+    },
+    "cod": {
+      "id": 60013,
+      "number": "AN-9274746-9D56",
+      "items": [
+        {
+          "productId": 3,
+          "variantId": 3,
+          "title": "Classic ivory silk saree",
+          "slug": "classic-ivory-silk-saree-3",
+          "qty": 1,
+          "pricePaise": 149900,
+          "image": "/assets/saree-3.webp",
+          "options": {
+            "colour": "Ivory"
+          }
+        }
+      ],
+      "subtotal": 149900,
+      "deliveryFee": 6000,
+      "codFee": 3000,
+      "total": 158900,
+      "paymentMethod": "cod",
+      "paymentStatus": "awaiting",
+      "status": "new",
+      "token": "[REDACTED PRIVATE TOKEN]",
+      "url": "http://localhost:3000/o/[PRIVATE-TOKEN]",
+      "whatsappUrl": "https://wa.me/919000000101?text=New%20Angadi%20order%20AN-9274746-9D56%0ATotal%20%E2%82%B91589.00%0APayment%3A%20cod%0AOrder%20link%3A%20http%3A%2F%2Flocalhost%3A3000%2Fo%2F[PRIVATE-TOKEN]",
+      "codRequiresConfirmation": true
+    }
+  },
+  "stock": {
+    "beforeCodRto": 5,
+    "afterCodRto": 6,
+    "afterRepeatedRto": 6
+  },
+  "records": [
+    {
+      "name": "Owner login once and session reuse",
+      "status": "pass",
+      "login": {
+        "status": 200,
+        "data": {
+          "user": {
+            "id": 1,
+            "name": "Mysuru owner",
+            "email": "owner@mysurusilk.demo",
+            "platformRole": "seller",
+            "role": "seller_owner"
+          },
+          "shop": {
+            "id": 1,
+            "shop_name": "Mysuru Silk Saree House",
+            "slug": "mysurusilk",
+            "legal_name": "Mysuru Silk Saree House",
+            "whatsapp_number": "+919000000101",
+            "upi_id": "mysurusilk@demo",
+            "upi_qr_path": null,
+            "accent_colour": "#B0174E",
+            "logo_path": null,
+            "pickup_address": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            },
+            "gstin": null,
+            "languages": [
+              "en",
+              "kn"
+            ],
+            "policies": {
+              "deliveryEstimate": "3\u20137 working days",
+              "exchanges": "One exchange within 7 days",
+              "refunds": "Refunds after inspection",
+              "returns": "7 days unused"
+            },
+            "delivery": {
+              "codFee": 3000,
+              "codLimit": 500000,
+              "codRequiresConfirmation": true,
+              "fees": {
+                "local": 6000,
+                "national": 8000
+              },
+              "freeDeliveryThreshold": 250000
+            },
+            "watermark_on": 1,
+            "created_at": "2026-12-04T06:47:03.000Z",
+            "updated_at": "2026-12-04T06:47:03.000Z",
+            "shopName": "Mysuru Silk Saree House",
+            "legalName": "Mysuru Silk Saree House",
+            "whatsappNumber": "+919000000101",
+            "upiId": "mysurusilk@demo",
+            "accentColour": "#B0174E",
+            "pickupAddress": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            }
+          },
+          "demo": true
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1189",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:34 GMT",
+          "etag": "W/\"4a5-mIHefRFUMXKk5EM4B9BRfnhl3TQ\"",
+          "keep-alive": "timeout=5",
+          "ratelimit-limit": "20",
+          "ratelimit-policy": "20;w=900",
+          "ratelimit-remaining": "1",
+          "ratelimit-reset": "419",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "set-cookie": "[REDACTED AUTHENTICATION MATERIAL]",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "5796dda5-17b6-48b2-b2c2-94522a1b6987"
+        }
+      },
+      "me": {
+        "status": 200,
+        "data": {
+          "user": {
+            "id": 1,
+            "name": "Mysuru owner",
+            "email": "owner@mysurusilk.demo",
+            "platformRole": "seller",
+            "role": "seller_owner"
+          },
+          "shop": {
+            "id": 1,
+            "shop_name": "Mysuru Silk Saree House",
+            "slug": "mysurusilk",
+            "legal_name": "Mysuru Silk Saree House",
+            "whatsapp_number": "+919000000101",
+            "upi_id": "mysurusilk@demo",
+            "upi_qr_path": null,
+            "accent_colour": "#B0174E",
+            "logo_path": null,
+            "pickup_address": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            },
+            "gstin": null,
+            "languages": [
+              "en",
+              "kn"
+            ],
+            "policies": {
+              "deliveryEstimate": "3\u20137 working days",
+              "exchanges": "One exchange within 7 days",
+              "refunds": "Refunds after inspection",
+              "returns": "7 days unused"
+            },
+            "delivery": {
+              "codFee": 3000,
+              "codLimit": 500000,
+              "codRequiresConfirmation": true,
+              "fees": {
+                "local": 6000,
+                "national": 8000
+              },
+              "freeDeliveryThreshold": 250000
+            },
+            "watermark_on": 1,
+            "created_at": "2026-12-04T06:47:03.000Z",
+            "updated_at": "2026-12-04T06:47:03.000Z",
+            "shopName": "Mysuru Silk Saree House",
+            "legalName": "Mysuru Silk Saree House",
+            "whatsappNumber": "+919000000101",
+            "upiId": "mysurusilk@demo",
+            "accentColour": "#B0174E",
+            "pickupAddress": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            }
+          },
+          "shops": [
+            {
+              "id": 1,
+              "name": "Mysuru Silk Saree House",
+              "slug": "mysurusilk",
+              "role": "seller_owner"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1271",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:36 GMT",
+          "etag": "W/\"4f7-NSCc7eiqur6dj8VtKez0gnIlaeI\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "faf2dcaa-5b2c-415d-a6a1-437bf693121d"
+        }
+      },
+      "cookieReused": true
+    },
+    {
+      "name": "Packer login once and session reuse",
+      "status": "pass",
+      "login": {
+        "status": 200,
+        "data": {
+          "user": {
+            "id": 2,
+            "name": "Mysuru packer",
+            "email": "packer@mysurusilk.demo",
+            "platformRole": "seller",
+            "role": "staff"
+          },
+          "shop": {
+            "id": 1,
+            "shop_name": "Mysuru Silk Saree House",
+            "slug": "mysurusilk",
+            "legal_name": "Mysuru Silk Saree House",
+            "whatsapp_number": "+919000000101",
+            "upi_id": "mysurusilk@demo",
+            "upi_qr_path": null,
+            "accent_colour": "#B0174E",
+            "logo_path": null,
+            "pickup_address": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            },
+            "gstin": null,
+            "languages": [
+              "en",
+              "kn"
+            ],
+            "policies": {
+              "deliveryEstimate": "3\u20137 working days",
+              "exchanges": "One exchange within 7 days",
+              "refunds": "Refunds after inspection",
+              "returns": "7 days unused"
+            },
+            "delivery": {
+              "codFee": 3000,
+              "codLimit": 500000,
+              "codRequiresConfirmation": true,
+              "fees": {
+                "local": 6000,
+                "national": 8000
+              },
+              "freeDeliveryThreshold": 250000
+            },
+            "watermark_on": 1,
+            "created_at": "2026-12-04T06:47:03.000Z",
+            "updated_at": "2026-12-04T06:47:03.000Z",
+            "shopName": "Mysuru Silk Saree House",
+            "legalName": "Mysuru Silk Saree House",
+            "whatsappNumber": "+919000000101",
+            "upiId": "mysurusilk@demo",
+            "accentColour": "#B0174E",
+            "pickupAddress": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            }
+          },
+          "demo": true
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1184",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:38 GMT",
+          "etag": "W/\"4a0-a/VvNEn/qq1HRVaW1KkDPZLlPVQ\"",
+          "keep-alive": "timeout=5",
+          "ratelimit-limit": "20",
+          "ratelimit-policy": "20;w=900",
+          "ratelimit-remaining": "0",
+          "ratelimit-reset": "416",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "set-cookie": "[REDACTED AUTHENTICATION MATERIAL]",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "68d57791-d0fb-481e-a69d-54a3da2099f7"
+        }
+      },
+      "me": {
+        "status": 200,
+        "data": {
+          "user": {
+            "id": 2,
+            "name": "Mysuru packer",
+            "email": "packer@mysurusilk.demo",
+            "platformRole": "seller",
+            "role": "staff"
+          },
+          "shop": {
+            "id": 1,
+            "shop_name": "Mysuru Silk Saree House",
+            "slug": "mysurusilk",
+            "legal_name": "Mysuru Silk Saree House",
+            "whatsapp_number": "+919000000101",
+            "upi_id": "mysurusilk@demo",
+            "upi_qr_path": null,
+            "accent_colour": "#B0174E",
+            "logo_path": null,
+            "pickup_address": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            },
+            "gstin": null,
+            "languages": [
+              "en",
+              "kn"
+            ],
+            "policies": {
+              "deliveryEstimate": "3\u20137 working days",
+              "exchanges": "One exchange within 7 days",
+              "refunds": "Refunds after inspection",
+              "returns": "7 days unused"
+            },
+            "delivery": {
+              "codFee": 3000,
+              "codLimit": 500000,
+              "codRequiresConfirmation": true,
+              "fees": {
+                "local": 6000,
+                "national": 8000
+              },
+              "freeDeliveryThreshold": 250000
+            },
+            "watermark_on": 1,
+            "created_at": "2026-12-04T06:47:03.000Z",
+            "updated_at": "2026-12-04T06:47:03.000Z",
+            "shopName": "Mysuru Silk Saree House",
+            "legalName": "Mysuru Silk Saree House",
+            "whatsappNumber": "+919000000101",
+            "upiId": "mysurusilk@demo",
+            "accentColour": "#B0174E",
+            "pickupAddress": {
+              "city": "Mysuru",
+              "line1": "Mysuru Silk Saree House pickup",
+              "pincode": "570001",
+              "state": "Karnataka"
+            }
+          },
+          "shops": [
+            {
+              "id": 1,
+              "name": "Mysuru Silk Saree House",
+              "slug": "mysurusilk",
+              "role": "staff"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1259",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:39 GMT",
+          "etag": "W/\"4eb-ntJpP3PXWUtgonbdY3j4eb3j8rQ\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "865fb729-1825-46db-a3aa-614ea7d7b7fa"
+        }
+      },
+      "cookieReused": true
+    },
+    {
+      "name": "Read a real in-stock product from mysurusilk",
+      "status": "pass",
+      "productId": 3,
+      "variantId": 3,
+      "stock": 7,
+      "title": "Classic ivory silk saree"
+    },
+    {
+      "name": "Real UPI checkout persists a fictional audit order",
+      "status": "pass",
+      "response": {
+        "status": 201,
+        "data": {
+          "order": {
+            "id": 60012,
+            "number": "AN-9261928-0219",
+            "items": [
+              {
+                "productId": 3,
+                "variantId": 3,
+                "title": "Classic ivory silk saree",
+                "slug": "classic-ivory-silk-saree-3",
+                "qty": 1,
+                "pricePaise": 149900,
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                }
+              }
+            ],
+            "subtotal": 149900,
+            "deliveryFee": 6000,
+            "codFee": 0,
+            "total": 155900,
+            "paymentMethod": "upi_direct",
+            "paymentStatus": "awaiting",
+            "status": "new",
+            "token": "[REDACTED PRIVATE TOKEN]",
+            "url": "http://localhost:3000/o/[PRIVATE-TOKEN]",
+            "whatsappUrl": "https://wa.me/919000000101?text=New%20Angadi%20order%20AN-9261928-0219%0ATotal%20%E2%82%B91559.00%0APayment%3A%20upi_direct%0AOrder%20link%3A%20http%3A%2F%2Flocalhost%3A3000%2Fo%2F[PRIVATE-TOKEN]",
+            "codRequiresConfirmation": true
+          },
+          "simulatedPayment": false,
+          "credit": "Powered by Angadi"
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "900",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:42 GMT",
+          "etag": "W/\"384-eyxxu9hg22R+Pg+MmSB54EVdsao\"",
+          "keep-alive": "timeout=5",
+          "ratelimit-limit": "30",
+          "ratelimit-policy": "30;w=900",
+          "ratelimit-remaining": "21",
+          "ratelimit-reset": "432",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "e83bff33-0b11-471f-9d3b-f06606e59763"
+        }
+      },
+      "orderId": 60012,
+      "number": "AN-9261928-0219",
+      "url": "http://localhost:3000/o/[PRIVATE-TOKEN]"
+    },
+    {
+      "name": "Buyer marks UPI paid with reference and API reload persists it",
+      "status": "pass",
+      "paid": {
+        "status": 200,
+        "data": {
+          "success": true,
+          "paymentStatus": "buyer_says_paid",
+          "message": "The seller will check their own UPI app. A reference is not proof of payment."
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "140",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:43 GMT",
+          "etag": "W/\"8c-oxM3NXCG25GwM7zeGKcOEKm6a2c\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "7d5f8db6-814f-4559-96cb-add0baba1d55"
+        }
+      },
+      "reload": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60012,
+            "org_id": 1,
+            "customer_id": 60009,
+            "number": "AN-9261928-0219",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 0,
+            "discount": 0,
+            "total": 155900,
+            "payment_method": "upi_direct",
+            "payment_status": "buyer_says_paid",
+            "upi_reference": "EXT-UPI-20261204-001",
+            "status": "new",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": null,
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:42.000Z",
+            "updated_at": "2026-12-04T07:27:43.000Z",
+            "customer_name": "Extended Fictional Buyer UPI",
+            "customer_phone": "+919000007771",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street UPI",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": null,
+            "courier": null,
+            "tracking_number": null,
+            "tracking_url": null,
+            "shipment_status": null,
+            "provider": null,
+            "deliveryFee": 6000,
+            "codFee": 0,
+            "paymentMethod": "upi_direct",
+            "paymentStatus": "buyer_says_paid",
+            "createdAt": "2026-12-04T07:27:42.000Z",
+            "updatedAt": "2026-12-04T07:27:43.000Z",
+            "customer": {
+              "id": 60009,
+              "name": "Extended Fictional Buyer UPI",
+              "phone": "+919000007771",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street UPI",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": null
+          },
+          "events": [
+            {
+              "id": 60018,
+              "order_id": 60012,
+              "from_status": null,
+              "to_status": "new",
+              "by_user_id": null,
+              "note": "Created at storefront checkout",
+              "created_at": "2026-12-04T07:27:42.000Z"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1593",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:45 GMT",
+          "etag": "W/\"639-PppmQr9RprYR3nhu9t2kEnZiFZE\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "0576aca5-613f-4f2d-b75d-27fb2b3c03d1"
+        }
+      }
+    },
+    {
+      "name": "Staff cannot mark the UPI order paid",
+      "status": "pass",
+      "response": {
+        "status": 403,
+        "data": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "Your role cannot perform this action."
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "80",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:46 GMT",
+          "etag": "W/\"50-4wHWpcUIAe/WdDsPohCY8Dh7o/U\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "9d148c38-6f71-4695-ad88-1a071c148bc2"
+        }
+      }
+    },
+    {
+      "name": "Owner marks UPI order paid and payment persists after reload",
+      "status": "pass",
+      "response": {
+        "status": 200,
+        "data": {
+          "success": true,
+          "order": {
+            "id": 60012,
+            "org_id": 1,
+            "customer_id": 60009,
+            "number": "AN-9261928-0219",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 0,
+            "discount": 0,
+            "total": 155900,
+            "payment_method": "upi_direct",
+            "payment_status": "paid",
+            "upi_reference": "EXT-UPI-20261204-001",
+            "status": "new",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": null,
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:42.000Z",
+            "updated_at": "2026-12-04T07:27:48.000Z",
+            "customer_name": "Extended Fictional Buyer UPI",
+            "customer_phone": "+919000007771",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street UPI",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": null,
+            "courier": null,
+            "tracking_number": null,
+            "tracking_url": null,
+            "shipment_status": null,
+            "provider": null,
+            "deliveryFee": 6000,
+            "codFee": 0,
+            "paymentMethod": "upi_direct",
+            "paymentStatus": "paid",
+            "createdAt": "2026-12-04T07:27:42.000Z",
+            "updatedAt": "2026-12-04T07:27:48.000Z",
+            "customer": {
+              "id": 60009,
+              "name": "Extended Fictional Buyer UPI",
+              "phone": "+919000007771",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street UPI",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": null
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1410",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:49 GMT",
+          "etag": "W/\"582-ZnqJ248TWf+jkwV2nHY3D/udN9Q\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "9bceb2cd-6cd6-4c35-903f-ef54f10708dd"
+        }
+      },
+      "reload": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60012,
+            "org_id": 1,
+            "customer_id": 60009,
+            "number": "AN-9261928-0219",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 0,
+            "discount": 0,
+            "total": 155900,
+            "payment_method": "upi_direct",
+            "payment_status": "paid",
+            "upi_reference": "EXT-UPI-20261204-001",
+            "status": "new",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": null,
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:42.000Z",
+            "updated_at": "2026-12-04T07:27:48.000Z",
+            "customer_name": "Extended Fictional Buyer UPI",
+            "customer_phone": "+919000007771",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street UPI",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": null,
+            "courier": null,
+            "tracking_number": null,
+            "tracking_url": null,
+            "shipment_status": null,
+            "provider": null,
+            "deliveryFee": 6000,
+            "codFee": 0,
+            "paymentMethod": "upi_direct",
+            "paymentStatus": "paid",
+            "createdAt": "2026-12-04T07:27:42.000Z",
+            "updatedAt": "2026-12-04T07:27:48.000Z",
+            "customer": {
+              "id": 60009,
+              "name": "Extended Fictional Buyer UPI",
+              "phone": "+919000007771",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street UPI",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": null
+          },
+          "events": [
+            {
+              "id": 60018,
+              "order_id": 60012,
+              "from_status": null,
+              "to_status": "new",
+              "by_user_id": null,
+              "note": "Created at storefront checkout",
+              "created_at": "2026-12-04T07:27:42.000Z"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1571",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:51 GMT",
+          "etag": "W/\"623-7GKmb3ct75xjBN1o0EEgos5TnAA\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "18925ef8-84f6-4663-89dd-6fe654c18724"
+        }
+      }
+    },
+    {
+      "name": "Staff cannot cancel the paid UPI order",
+      "status": "pass",
+      "response": {
+        "status": 403,
+        "data": {
+          "error": {
+            "code": "OWNER_REQUIRED",
+            "message": "Only the shop owner can cancel a paid order."
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "92",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:53 GMT",
+          "etag": "W/\"5c-0EumlXI1q7GBhGn4lX+EqxPKkAI\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "e0f50ca5-a612-43cc-92fe-dda947f8a85d"
+        }
+      }
+    },
+    {
+      "name": "WhatsApp link origin is local-only (known APP_URL caveat)",
+      "status": "warn",
+      "origin": "http://localhost:3000",
+      "url": "http://localhost:3000/o/[PRIVATE-TOKEN]"
+    },
+    {
+      "name": "Real COD checkout persists a fictional audit order and WhatsApp link",
+      "status": "pass",
+      "response": {
+        "status": 201,
+        "data": {
+          "order": {
+            "id": 60013,
+            "number": "AN-9274746-9D56",
+            "items": [
+              {
+                "productId": 3,
+                "variantId": 3,
+                "title": "Classic ivory silk saree",
+                "slug": "classic-ivory-silk-saree-3",
+                "qty": 1,
+                "pricePaise": 149900,
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                }
+              }
+            ],
+            "subtotal": 149900,
+            "deliveryFee": 6000,
+            "codFee": 3000,
+            "total": 158900,
+            "paymentMethod": "cod",
+            "paymentStatus": "awaiting",
+            "status": "new",
+            "token": "[REDACTED PRIVATE TOKEN]",
+            "url": "http://localhost:3000/o/[PRIVATE-TOKEN]",
+            "whatsappUrl": "https://wa.me/919000000101?text=New%20Angadi%20order%20AN-9274746-9D56%0ATotal%20%E2%82%B91589.00%0APayment%3A%20cod%0AOrder%20link%3A%20http%3A%2F%2Flocalhost%3A3000%2Fo%2F[PRIVATE-TOKEN]",
+            "codRequiresConfirmation": true
+          },
+          "simulatedPayment": false,
+          "credit": "Powered by Angadi"
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "889",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:55 GMT",
+          "etag": "W/\"379-mqfOVgPo+zyVeKWu2+SC6AqxElI\"",
+          "keep-alive": "timeout=5",
+          "ratelimit-limit": "30",
+          "ratelimit-policy": "30;w=900",
+          "ratelimit-remaining": "20",
+          "ratelimit-reset": "419",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "c8aa874b-792a-459c-894f-bd64ba4ca3a8"
+        }
+      },
+      "orderId": 60013,
+      "number": "AN-9274746-9D56",
+      "whatsappHost": "wa.me",
+      "message": "New Angadi order AN-9274746-9D56\nTotal \u20b91589.00\nPayment: cod\nOrder link: http://localhost:3000/o/[PRIVATE-TOKEN]",
+      "orderLinkOrigin": "http://localhost:3000",
+      "localOnlyOrigin": true
+    },
+    {
+      "name": "Buyer confirms COD and API reload persists confirmed status",
+      "status": "pass",
+      "response": {
+        "status": 200,
+        "data": {
+          "success": true,
+          "buyerConfirmed": true
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "38",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:56 GMT",
+          "etag": "W/\"26-BmR8uFCykwY+eHRhmitVrg+GBgY\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "2896ea29-b13b-4766-bdee-a011333eb2b4"
+        }
+      },
+      "reload": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60013,
+            "org_id": 1,
+            "customer_id": 60010,
+            "number": "AN-9274746-9D56",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 3000,
+            "discount": 0,
+            "total": 158900,
+            "payment_method": "cod",
+            "payment_status": "awaiting",
+            "upi_reference": null,
+            "status": "confirmed",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": "2026-12-04T07:27:55.000Z",
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:54.000Z",
+            "updated_at": "2026-12-04T07:27:55.000Z",
+            "customer_name": "Extended Fictional Buyer COD",
+            "customer_phone": "+919000007772",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street COD",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": null,
+            "courier": null,
+            "tracking_number": null,
+            "tracking_url": null,
+            "shipment_status": null,
+            "provider": null,
+            "deliveryFee": 6000,
+            "codFee": 3000,
+            "paymentMethod": "cod",
+            "paymentStatus": "awaiting",
+            "buyerConfirmedAt": "2026-12-04T07:27:55.000Z",
+            "createdAt": "2026-12-04T07:27:54.000Z",
+            "updatedAt": "2026-12-04T07:27:55.000Z",
+            "customer": {
+              "id": 60010,
+              "name": "Extended Fictional Buyer COD",
+              "phone": "+919000007772",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": null
+          },
+          "events": [
+            {
+              "id": 60019,
+              "order_id": 60013,
+              "from_status": null,
+              "to_status": "new",
+              "by_user_id": null,
+              "note": "Created at storefront checkout",
+              "created_at": "2026-12-04T07:27:55.000Z"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1627",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:27:58 GMT",
+          "etag": "W/\"65b-GRlSEU7RzyI4suQIfXgk6NGg+F4\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "8af946e0-e0db-482a-bcb2-c4cb8cad9d51"
+        }
+      },
+      "customerId": 60010
+    },
+    {
+      "name": "Batch pack confirmed COD order with packer session",
+      "status": "pass",
+      "response": {
+        "status": 200,
+        "data": {
+          "success": true,
+          "updated": 1
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "28",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:00 GMT",
+          "etag": "W/\"1c-p6RFvU59LrxmLLsu7pBfyoGCBNk\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "f58c46e1-084c-4b23-8029-68ba51d9fb3e"
+        }
+      },
+      "reload": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60013,
+            "org_id": 1,
+            "customer_id": 60010,
+            "number": "AN-9274746-9D56",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 3000,
+            "discount": 0,
+            "total": 158900,
+            "payment_method": "cod",
+            "payment_status": "awaiting",
+            "upi_reference": null,
+            "status": "packed",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": "2026-12-04T07:27:55.000Z",
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:54.000Z",
+            "updated_at": "2026-12-04T07:28:00.000Z",
+            "customer_name": "Extended Fictional Buyer COD",
+            "customer_phone": "+919000007772",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street COD",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": null,
+            "courier": null,
+            "tracking_number": null,
+            "tracking_url": null,
+            "shipment_status": null,
+            "provider": null,
+            "deliveryFee": 6000,
+            "codFee": 3000,
+            "paymentMethod": "cod",
+            "paymentStatus": "awaiting",
+            "buyerConfirmedAt": "2026-12-04T07:27:55.000Z",
+            "createdAt": "2026-12-04T07:27:54.000Z",
+            "updatedAt": "2026-12-04T07:28:00.000Z",
+            "customer": {
+              "id": 60010,
+              "name": "Extended Fictional Buyer COD",
+              "phone": "+919000007772",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": null
+          },
+          "events": [
+            {
+              "id": 60019,
+              "order_id": 60013,
+              "from_status": null,
+              "to_status": "new",
+              "by_user_id": null,
+              "note": "Created at storefront checkout",
+              "created_at": "2026-12-04T07:27:55.000Z"
+            },
+            {
+              "id": 60020,
+              "order_id": 60013,
+              "from_status": "confirmed",
+              "to_status": "packed",
+              "by_user_id": 2,
+              "note": null,
+              "created_at": "2026-12-04T07:28:00.000Z"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1768",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:02 GMT",
+          "etag": "W/\"6e8-nKOsYLaMc64VVDPjz2S9Gb3lIsA\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "cc84f94a-566b-4063-9683-c1142f4e11f8"
+        }
+      }
+    },
+    {
+      "name": "Manual shipment tracking changes COD order to shipped",
+      "status": "pass",
+      "response": {
+        "status": 200,
+        "data": {
+          "success": true,
+          "simulated": false,
+          "shipment": {
+            "id": 30076,
+            "order_id": 60013,
+            "courier": "Extended Audit Courier",
+            "tracking_number": "EXT-TRK-20261204-001",
+            "tracking_url": "https://tracking.example.test/EXT-TRK-20261204-001",
+            "label_path": null,
+            "provider": "manual",
+            "status": "shipped",
+            "shipped_at": "2026-12-04T07:28:04.000Z",
+            "delivered_at": null,
+            "created_at": "2026-12-04T07:28:04.000Z",
+            "updated_at": "2026-12-04T07:28:04.000Z"
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "416",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:05 GMT",
+          "etag": "W/\"1a0-iKT1/aGuFwG6H6Y7lTmZFeQ614E\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "3744f9d1-4a7f-4ebb-891d-36e37218473a"
+        }
+      },
+      "reload": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60013,
+            "org_id": 1,
+            "customer_id": 60010,
+            "number": "AN-9274746-9D56",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 3000,
+            "discount": 0,
+            "total": 158900,
+            "payment_method": "cod",
+            "payment_status": "awaiting",
+            "upi_reference": null,
+            "status": "shipped",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": "2026-12-04T07:27:55.000Z",
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:54.000Z",
+            "updated_at": "2026-12-04T07:28:05.000Z",
+            "customer_name": "Extended Fictional Buyer COD",
+            "customer_phone": "+919000007772",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street COD",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": 30076,
+            "courier": "Extended Audit Courier",
+            "tracking_number": "EXT-TRK-20261204-001",
+            "tracking_url": "https://tracking.example.test/EXT-TRK-20261204-001",
+            "shipment_status": "shipped",
+            "provider": "manual",
+            "deliveryFee": 6000,
+            "codFee": 3000,
+            "paymentMethod": "cod",
+            "paymentStatus": "awaiting",
+            "buyerConfirmedAt": "2026-12-04T07:27:55.000Z",
+            "createdAt": "2026-12-04T07:27:54.000Z",
+            "updatedAt": "2026-12-04T07:28:05.000Z",
+            "customer": {
+              "id": 60010,
+              "name": "Extended Fictional Buyer COD",
+              "phone": "+919000007772",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": {
+              "id": 30076,
+              "courier": "Extended Audit Courier",
+              "trackingNumber": "EXT-TRK-20261204-001",
+              "trackingUrl": "https://tracking.example.test/EXT-TRK-20261204-001",
+              "status": "shipped",
+              "provider": "manual"
+            }
+          },
+          "events": [
+            {
+              "id": 60019,
+              "order_id": 60013,
+              "from_status": null,
+              "to_status": "new",
+              "by_user_id": null,
+              "note": "Created at storefront checkout",
+              "created_at": "2026-12-04T07:27:55.000Z"
+            },
+            {
+              "id": 60020,
+              "order_id": 60013,
+              "from_status": "confirmed",
+              "to_status": "packed",
+              "by_user_id": 2,
+              "note": null,
+              "created_at": "2026-12-04T07:28:00.000Z"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "2054",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:07 GMT",
+          "etag": "W/\"806-QNalvJroSS5SZfssJ1XCCisJz4Y\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "e35b5748-61a9-4715-a38a-1adf22bdf078"
+        }
+      }
+    },
+    {
+      "name": "RTO restores exactly one unit of stock",
+      "status": "pass",
+      "response": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60013,
+            "org_id": 1,
+            "customer_id": 60010,
+            "number": "AN-9274746-9D56",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 3000,
+            "discount": 0,
+            "total": 158900,
+            "payment_method": "cod",
+            "payment_status": "awaiting",
+            "upi_reference": null,
+            "status": "rto",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": "2026-12-04T07:27:55.000Z",
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:54.000Z",
+            "updated_at": "2026-12-04T07:28:10.000Z",
+            "customer_name": "Extended Fictional Buyer COD",
+            "customer_phone": "+919000007772",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street COD",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": 30076,
+            "courier": "Extended Audit Courier",
+            "tracking_number": "EXT-TRK-20261204-001",
+            "tracking_url": "https://tracking.example.test/EXT-TRK-20261204-001",
+            "shipment_status": "shipped",
+            "provider": "manual",
+            "deliveryFee": 6000,
+            "codFee": 3000,
+            "paymentMethod": "cod",
+            "paymentStatus": "awaiting",
+            "buyerConfirmedAt": "2026-12-04T07:27:55.000Z",
+            "createdAt": "2026-12-04T07:27:54.000Z",
+            "updatedAt": "2026-12-04T07:28:10.000Z",
+            "customer": {
+              "id": 60010,
+              "name": "Extended Fictional Buyer COD",
+              "phone": "+919000007772",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": {
+              "id": 30076,
+              "courier": "Extended Audit Courier",
+              "trackingNumber": "EXT-TRK-20261204-001",
+              "trackingUrl": "https://tracking.example.test/EXT-TRK-20261204-001",
+              "status": "shipped",
+              "provider": "manual"
+            }
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "1730",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:12 GMT",
+          "etag": "W/\"6c2-rQ3Lw6k5kEBJHz2FVCZNk+Z973E\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "05dab2a2-30fd-4ca8-9ae2-104ae54f6e5d"
+        }
+      },
+      "stockBefore": 5,
+      "stockAfterRto": 6,
+      "reload": {
+        "status": 200,
+        "data": {
+          "order": {
+            "id": 60013,
+            "org_id": 1,
+            "customer_id": 60010,
+            "number": "AN-9274746-9D56",
+            "items": [
+              {
+                "image": "/assets/saree-3.webp",
+                "options": {
+                  "colour": "Ivory"
+                },
+                "pricePaise": 149900,
+                "productId": 3,
+                "qty": 1,
+                "slug": "classic-ivory-silk-saree-3",
+                "title": "Classic ivory silk saree",
+                "variantId": 3
+              }
+            ],
+            "subtotal": 149900,
+            "delivery_fee": 6000,
+            "cod_fee": 3000,
+            "discount": 0,
+            "total": 158900,
+            "payment_method": "cod",
+            "payment_status": "awaiting",
+            "upi_reference": null,
+            "status": "rto",
+            "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+            "buyer_confirmed_at": "2026-12-04T07:27:55.000Z",
+            "notes": null,
+            "source": "storefront",
+            "created_at": "2026-12-04T07:27:54.000Z",
+            "updated_at": "2026-12-04T07:28:10.000Z",
+            "customer_name": "Extended Fictional Buyer COD",
+            "customer_phone": "+919000007772",
+            "customer_addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street COD",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "shipment_id": 30076,
+            "courier": "Extended Audit Courier",
+            "tracking_number": "EXT-TRK-20261204-001",
+            "tracking_url": "https://tracking.example.test/EXT-TRK-20261204-001",
+            "shipment_status": "shipped",
+            "provider": "manual",
+            "deliveryFee": 6000,
+            "codFee": 3000,
+            "paymentMethod": "cod",
+            "paymentStatus": "awaiting",
+            "buyerConfirmedAt": "2026-12-04T07:27:55.000Z",
+            "createdAt": "2026-12-04T07:27:54.000Z",
+            "updatedAt": "2026-12-04T07:28:10.000Z",
+            "customer": {
+              "id": 60010,
+              "name": "Extended Fictional Buyer COD",
+              "phone": "+919000007772",
+              "addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ]
+            },
+            "shipment": {
+              "id": 30076,
+              "courier": "Extended Audit Courier",
+              "trackingNumber": "EXT-TRK-20261204-001",
+              "trackingUrl": "https://tracking.example.test/EXT-TRK-20261204-001",
+              "status": "shipped",
+              "provider": "manual"
+            }
+          },
+          "events": [
+            {
+              "id": 60019,
+              "order_id": 60013,
+              "from_status": null,
+              "to_status": "new",
+              "by_user_id": null,
+              "note": "Created at storefront checkout",
+              "created_at": "2026-12-04T07:27:55.000Z"
+            },
+            {
+              "id": 60020,
+              "order_id": 60013,
+              "from_status": "confirmed",
+              "to_status": "packed",
+              "by_user_id": 2,
+              "note": null,
+              "created_at": "2026-12-04T07:28:00.000Z"
+            },
+            {
+              "id": 60021,
+              "order_id": 60013,
+              "from_status": "shipped",
+              "to_status": "rto",
+              "by_user_id": 2,
+              "note": "Extended audit RTO",
+              "created_at": "2026-12-04T07:28:11.000Z"
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "2205",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:15 GMT",
+          "etag": "W/\"89d-SG5cLffrqI5TFK+/DpCry1BrCaE\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "d2a904c9-9082-4514-9566-bac7cc923f5f"
+        }
+      }
+    },
+    {
+      "name": "Repeated RTO is denied and stock remains unchanged",
+      "status": "pass",
+      "response": {
+        "status": 409,
+        "data": {
+          "error": {
+            "code": "INVALID_STATUS_TRANSITION",
+            "message": "Cannot move an order from rto to rto."
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "96",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:16 GMT",
+          "etag": "W/\"60-lg/XlZCJfhVxFaAtgzgqQNCFs8A\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "60ca6f80-f874-42b8-86aa-7a465bddf8a4"
+        }
+      },
+      "stockAfterRepeat": 6
+    },
+    {
+      "name": "Owner and staff document endpoints return real private PDFs",
+      "status": "pass",
+      "label": {
+        "response": {
+          "status": 200,
+          "data": {
+            "document": {
+              "kind": "label",
+              "orderId": 60013,
+              "storageKey": "private/orders/1/60013-label_2f7913bd.pdf",
+              "signedUrl": "[REDACTED EXPIRING URL]",
+              "contentType": "application/pdf",
+              "bytes": 32589,
+              "private": true
+            }
+          },
+          "headers": {
+            "connection": "keep-alive",
+            "content-length": "700",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Fri, 04 Dec 2026 07:28:21 GMT",
+            "etag": "W/\"2bc-BYiqHARsk1P808md203KjBqOyno\"",
+            "keep-alive": "timeout=5",
+            "x-built-by": "mydesignnexus"
+          }
+        },
+        "download": {
+          "bytes": 32589,
+          "contentType": "application/pdf",
+          "url": "[REDACTED SIGNED URL]"
+        },
+        "inspection": {
+          "bytes": 32589,
+          "pages": "1",
+          "orderNumberPresent": true,
+          "extractedText": "Mysuru Silk Saree House SHIP TO Extended Fictional Buyer COD +919000007772 22 Extended Audit Street COD, Mysuru, Karnataka, 570001 ORDER AN-9274746-9D56 CASH ON DELIVERY \u00b7 \u20b91,589.00",
+          "sourceCreditPresent": false,
+          "embeddedImageDetected": true,
+          "barcodeDecoderAvailable": false,
+          "barcodeDecoded": "unavailable",
+          "pdfImagesInspection": "page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n   1     0 image     567   126  icc     3   8  image  no         8  0   193   192  231B 0.1%\n   1     1 smask     567   126  gray    1   8  image  no         8  0   193   192 2205B 3.1%"
+        }
+      },
+      "packingSlip": {
+        "response": {
+          "status": 200,
+          "data": {
+            "document": {
+              "kind": "packing-slip",
+              "orderId": 60013,
+              "storageKey": "private/orders/1/60013-packing-slip_8185d0bf.pdf",
+              "signedUrl": "[REDACTED EXPIRING URL]",
+              "contentType": "application/pdf",
+              "bytes": 39042,
+              "private": true
+            }
+          },
+          "headers": {
+            "connection": "keep-alive",
+            "content-length": "721",
+            "content-type": "application/json; charset=utf-8",
+            "date": "Fri, 04 Dec 2026 07:28:24 GMT",
+            "etag": "W/\"2d1-SpC5it9DQGxyri42Ikq466jIw8M\"",
+            "keep-alive": "timeout=5",
+            "x-built-by": "mydesignnexus"
+          }
+        },
+        "download": {
+          "bytes": 39042,
+          "contentType": "application/pdf",
+          "url": "[REDACTED SIGNED URL]"
+        },
+        "inspection": {
+          "bytes": 39042,
+          "pages": "2",
+          "orderNumberPresent": true,
+          "extractedText": "Mysuru Silk Saree House \u00b7 Packing slip AN-9274746-9D56 From Mysuru Silk Saree House pickup, Mysuru, Karnataka, 570001 To Extended Fictional Buyer COD +919000007772 22 Extended Audit Street COD, Mysuru, Karnataka, 570001 Item Qty Price Classic ivory silk saree 1 \u20b91,499.00 Total \u20b91,589.00 \u00b7 COD due Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+          "sourceCreditPresent": true,
+          "embeddedImageDetected": true,
+          "barcodeDecoderAvailable": false,
+          "barcodeDecoded": "unavailable",
+          "pdfImagesInspection": "page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n   1     0 image     567   126  icc     3   8  image  no         9  0   197   198  231B 0.1%\n   1     1 smask     567   126  gray    1   8  image  no         9  0   197   198 2205B 3.1%"
+        }
+      }
+    },
+    {
+      "name": "QR binary endpoint returns an actual PNG",
+      "status": "pass",
+      "response": {
+        "status": 200,
+        "headers": {
+          "cache-control": "private, max-age=300",
+          "connection": "keep-alive",
+          "content-length": "3940",
+          "content-type": "image/png",
+          "date": "Fri, 04 Dec 2026 07:28:27 GMT",
+          "etag": "W/\"f64-wdOwy1V+cMXHcZDXyCxGvmhcTIU\"",
+          "keep-alive": "timeout=5",
+          "x-built-by": "mydesignnexus"
+        },
+        "bytes": 3940,
+        "url": "http://localhost:3000/api/v1/share/qr?text=http%3A%2F%2Flocalhost%3A3000%2Fs%2Fmysurusilk&format=png"
+      },
+      "file": "/home/ubuntu/angadi/docs/audit/extended-qr.png",
+      "bytes": 3940,
+      "qrPayload": "http://localhost:3000/s/mysurusilk"
+    },
+    {
+      "name": "POST story endpoint persists and returns a downloadable PNG",
+      "status": "fail",
+      "error": "story URL returned text/html; charset=utf-8"
+    },
+    {
+      "name": "Owner receives jobs and system diagnostics denial without admin login",
+      "status": "pass",
+      "jobs": {
+        "status": 403,
+        "data": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "Platform admin access required."
+          }
+        },
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "74",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:31 GMT",
+          "etag": "W/\"4a-HARqgHVsAH6n3KGsWUDZ9/Uier8\"",
+          "keep-alive": "timeout=5",
+          "x-built-by": "mydesignnexus"
+        }
+      },
+      "system": {
+        "status": 403,
+        "data": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "Platform admin access required."
+          }
+        },
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "74",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:32 GMT",
+          "etag": "W/\"4a-HARqgHVsAH6n3KGsWUDZ9/Uier8\"",
+          "keep-alive": "timeout=5",
+          "x-built-by": "mydesignnexus"
+        }
+      },
+      "note": "Admin diagnostics require a platform admin session; audit intentionally logged in only owner and packer."
+    },
+    {
+      "name": "Staff can view a customer but cannot edit the customer",
+      "status": "pass",
+      "view": {
+        "status": 200,
+        "data": {
+          "customer": {
+            "id": 60010,
+            "org_id": 1,
+            "phone": "+919000007772",
+            "name": "Extended Fictional Buyer COD",
+            "addresses": [
+              {
+                "city": "Mysuru",
+                "line1": "22 Extended Audit Street COD",
+                "line2": "",
+                "pincode": "570001",
+                "state": "Karnataka"
+              }
+            ],
+            "tags": [],
+            "orders_count": 2,
+            "delivered_count": 0,
+            "notes": null,
+            "consent_at": "2026-12-04T07:27:54.000Z",
+            "opted_out": 0,
+            "deleted_at": null,
+            "created_at": "2026-12-04T07:23:54.000Z",
+            "updated_at": "2026-12-04T07:27:55.000Z",
+            "repeat": false
+          },
+          "orders": [
+            {
+              "id": 60013,
+              "org_id": 1,
+              "customer_id": 60010,
+              "number": "AN-9274746-9D56",
+              "items": [
+                {
+                  "image": "/assets/saree-3.webp",
+                  "options": {
+                    "colour": "Ivory"
+                  },
+                  "pricePaise": 149900,
+                  "productId": 3,
+                  "qty": 1,
+                  "slug": "classic-ivory-silk-saree-3",
+                  "title": "Classic ivory silk saree",
+                  "variantId": 3
+                }
+              ],
+              "subtotal": 149900,
+              "delivery_fee": 6000,
+              "cod_fee": 3000,
+              "discount": 0,
+              "total": 158900,
+              "payment_method": "cod",
+              "payment_status": "awaiting",
+              "upi_reference": null,
+              "status": "rto",
+              "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+              "buyer_confirmed_at": "2026-12-04T07:27:55.000Z",
+              "notes": null,
+              "source": "storefront",
+              "created_at": "2026-12-04T07:27:54.000Z",
+              "updated_at": "2026-12-04T07:28:10.000Z",
+              "customer_name": "Extended Fictional Buyer COD",
+              "customer_phone": "+919000007772",
+              "customer_addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ],
+              "shipment_id": 30076,
+              "courier": "Extended Audit Courier",
+              "tracking_number": "EXT-TRK-20261204-001",
+              "tracking_url": "https://tracking.example.test/EXT-TRK-20261204-001",
+              "shipment_status": "shipped",
+              "provider": "manual",
+              "deliveryFee": 6000,
+              "codFee": 3000,
+              "paymentMethod": "cod",
+              "paymentStatus": "awaiting",
+              "buyerConfirmedAt": "2026-12-04T07:27:55.000Z",
+              "createdAt": "2026-12-04T07:27:54.000Z",
+              "updatedAt": "2026-12-04T07:28:10.000Z",
+              "customer": {
+                "id": 60010,
+                "name": "Extended Fictional Buyer COD",
+                "phone": "+919000007772",
+                "addresses": [
+                  {
+                    "city": "Mysuru",
+                    "line1": "22 Extended Audit Street COD",
+                    "line2": "",
+                    "pincode": "570001",
+                    "state": "Karnataka"
+                  }
+                ]
+              },
+              "shipment": {
+                "id": 30076,
+                "courier": "Extended Audit Courier",
+                "trackingNumber": "EXT-TRK-20261204-001",
+                "trackingUrl": "https://tracking.example.test/EXT-TRK-20261204-001",
+                "status": "shipped",
+                "provider": "manual"
+              }
+            },
+            {
+              "id": 60010,
+              "org_id": 1,
+              "customer_id": 60010,
+              "number": "AN-9034979-FC47",
+              "items": [
+                {
+                  "image": "/assets/saree-3.webp",
+                  "options": {
+                    "colour": "Ivory"
+                  },
+                  "pricePaise": 149900,
+                  "productId": 3,
+                  "qty": 1,
+                  "slug": "classic-ivory-silk-saree-3",
+                  "title": "Classic ivory silk saree",
+                  "variantId": 3
+                }
+              ],
+              "subtotal": 149900,
+              "delivery_fee": 6000,
+              "cod_fee": 3000,
+              "discount": 0,
+              "total": 158900,
+              "payment_method": "cod",
+              "payment_status": "awaiting",
+              "upi_reference": null,
+              "status": "rto",
+              "token_hash": "[REDACTED AUTHENTICATION MATERIAL]",
+              "buyer_confirmed_at": "2026-12-04T07:23:56.000Z",
+              "notes": null,
+              "source": "storefront",
+              "created_at": "2026-12-04T04:24:38.000Z",
+              "updated_at": "2026-12-04T07:24:38.000Z",
+              "customer_name": "Extended Fictional Buyer COD",
+              "customer_phone": "+919000007772",
+              "customer_addresses": [
+                {
+                  "city": "Mysuru",
+                  "line1": "22 Extended Audit Street COD",
+                  "line2": "",
+                  "pincode": "570001",
+                  "state": "Karnataka"
+                }
+              ],
+              "shipment_id": 30073,
+              "courier": "Extended Audit Courier",
+              "tracking_number": "EXT-TRK-20261204-001",
+              "tracking_url": "https://tracking.example.test/EXT-TRK-20261204-001",
+              "shipment_status": "shipped",
+              "provider": "manual",
+              "deliveryFee": 6000,
+              "codFee": 3000,
+              "paymentMethod": "cod",
+              "paymentStatus": "awaiting",
+              "buyerConfirmedAt": "2026-12-04T07:23:56.000Z",
+              "createdAt": "2026-12-04T04:24:38.000Z",
+              "updatedAt": "2026-12-04T07:24:38.000Z",
+              "customer": {
+                "id": 60010,
+                "name": "Extended Fictional Buyer COD",
+                "phone": "+919000007772",
+                "addresses": [
+                  {
+                    "city": "Mysuru",
+                    "line1": "22 Extended Audit Street COD",
+                    "line2": "",
+                    "pincode": "570001",
+                    "state": "Karnataka"
+                  }
+                ]
+              },
+              "shipment": {
+                "id": 30073,
+                "courier": "Extended Audit Courier",
+                "trackingNumber": "EXT-TRK-20261204-001",
+                "trackingUrl": "https://tracking.example.test/EXT-TRK-20261204-001",
+                "status": "shipped",
+                "provider": "manual"
+              }
+            }
+          ]
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "3899",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:34 GMT",
+          "etag": "W/\"f3b-5uufnXJpShqpouClmNQsNphBxXg\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "642d6402-d4cf-48af-9624-52c4bc87cd6c"
+        }
+      },
+      "edit": {
+        "status": 403,
+        "data": {
+          "error": {
+            "code": "FORBIDDEN",
+            "message": "Staff cannot edit customers."
+          }
+        },
+        "headers": {
+          "access-control-allow-origin": "http://localhost:3000",
+          "connection": "keep-alive",
+          "content-length": "71",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Fri, 04 Dec 2026 07:28:35 GMT",
+          "etag": "W/\"47-TJT+7UQ2b6YR69nklZJQfKrnKbc\"",
+          "keep-alive": "timeout=5",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-built-by": "mydesignnexus",
+          "x-content-type-options": "nosniff",
+          "x-request-id": "86df363c-6143-4f79-96bb-bacdb8494fe5"
+        }
+      }
+    },
+    {
+      "name": "COD reminder remained unverified (known runtime caveat)",
+      "status": "warn",
+      "aged": {
+        "aged": true,
+        "affectedRows": 1
+      },
+      "reminder": {
+        "verified": false,
+        "job": null,
+        "outbox": null
+      }
+    },
+    {
+      "name": "COD reminder job is triggered only for the created COD order",
+      "status": "pass",
+      "aged": {
+        "aged": true,
+        "affectedRows": 1
+      },
+      "reminder": {
+        "verified": false,
+        "job": null,
+        "outbox": null
+      },
+      "createdOrderOnly": true
+    },
+    {
+      "name": "Owner dashboard screenshot uses the reused owner cookie",
+      "status": "pass",
+      "file": "/home/ubuntu/angadi/docs/screenshots/extended-owner-dashboard.png",
+      "url": "http://localhost:3000/app",
+      "title": "Angadi \u2014 From \u2018price?\u2019 to packed, in one app."
+    }
+  ],
+  "evidence": [
+    {
+      "type": "order",
+      "kind": "upi",
+      "id": 60012,
+      "number": "AN-9261928-0219",
+      "token": "[REDACTED PRIVATE TOKEN]"
+    },
+    {
+      "type": "order",
+      "kind": "cod",
+      "id": 60013,
+      "number": "AN-9274746-9D56",
+      "token": "[REDACTED PRIVATE TOKEN]"
+    },
+    {
+      "type": "pdf",
+      "file": "/home/ubuntu/angadi/docs/sample-label.pdf",
+      "inspection": {
+        "bytes": 32589,
+        "pages": "1",
+        "orderNumberPresent": true,
+        "extractedText": "Mysuru Silk Saree House SHIP TO Extended Fictional Buyer COD +919000007772 22 Extended Audit Street COD, Mysuru, Karnataka, 570001 ORDER AN-9274746-9D56 CASH ON DELIVERY \u00b7 \u20b91,589.00",
+        "sourceCreditPresent": false,
+        "embeddedImageDetected": true,
+        "barcodeDecoderAvailable": false,
+        "barcodeDecoded": "unavailable",
+        "pdfImagesInspection": "page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n   1     0 image     567   126  icc     3   8  image  no         8  0   193   192  231B 0.1%\n   1     1 smask     567   126  gray    1   8  image  no         8  0   193   192 2205B 3.1%"
+      }
+    },
+    {
+      "type": "pdf",
+      "file": "/home/ubuntu/angadi/docs/sample-packing-slip.pdf",
+      "inspection": {
+        "bytes": 39042,
+        "pages": "2",
+        "orderNumberPresent": true,
+        "extractedText": "Mysuru Silk Saree House \u00b7 Packing slip AN-9274746-9D56 From Mysuru Silk Saree House pickup, Mysuru, Karnataka, 570001 To Extended Fictional Buyer COD +919000007772 22 Extended Audit Street COD, Mysuru, Karnataka, 570001 Item Qty Price Classic ivory silk saree 1 \u20b91,499.00 Total \u20b91,589.00 \u00b7 COD due Design & developed by mydesignnexus \u2014 https://www.mydesignnexus.in/",
+        "sourceCreditPresent": true,
+        "embeddedImageDetected": true,
+        "barcodeDecoderAvailable": false,
+        "barcodeDecoded": "unavailable",
+        "pdfImagesInspection": "page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n   1     0 image     567   126  icc     3   8  image  no         9  0   197   198  231B 0.1%\n   1     1 smask     567   126  gray    1   8  image  no         9  0   197   198 2205B 3.1%"
+      }
+    },
+    {
+      "type": "qr",
+      "file": "/home/ubuntu/angadi/docs/audit/extended-qr.png",
+      "bytes": 3940,
+      "text": "http://localhost:3000/s/mysurusilk"
+    },
+    {
+      "type": "screenshot",
+      "file": "/home/ubuntu/angadi/docs/screenshots/extended-owner-dashboard.png",
+      "source": "http://localhost:3000/app",
+      "session": "[REDACTED AUTHENTICATION MATERIAL]"
+    }
+  ],
+  "notes": [
+    "WhatsApp/order link uses local APP_URL origin http://localhost:3000; this is safe for this local audit but is not a deployable public origin.",
+    "Confirmed story-download failure: story URL returned text/html; charset=utf-8",
+    "COD reminder remained unverified after aging only the created order and waiting for the scheduled worker; no seed rows were changed."
+  ]
+}

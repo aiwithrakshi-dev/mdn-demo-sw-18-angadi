@@ -1,0 +1,46 @@
+{
+  "scope": "Requested supplemental phone evidence; not a full UI acceptance pass",
+  "results": [
+    {
+      "screen": "order-upi",
+      "path": "docs/screenshots/order-upi-phone.png",
+      "width": 390,
+      "overflow": false,
+      "route": "/o/:private-token"
+    },
+    {
+      "screen": "order-upi-payment",
+      "path": "docs/screenshots/order-upi-payment-phone.png"
+    },
+    {
+      "screen": "order-detail",
+      "path": "docs/screenshots/order-detail-phone.png",
+      "width": 390,
+      "overflow": false,
+      "route": "/app/orders/60007"
+    },
+    {
+      "screen": "labels",
+      "path": "docs/screenshots/labels-phone.png",
+      "width": 390,
+      "overflow": false,
+      "route": "/app/shipping"
+    },
+    {
+      "screen": "landing-hero",
+      "path": "docs/screenshots/landing-hero-phone.png",
+      "width": 390,
+      "overflow": false,
+      "route": "/"
+    },
+    {
+      "screen": "film",
+      "path": "docs/screenshots/film-phone.png",
+      "release": "unreleased; no playable film asserted"
+    },
+    {
+      "screen": "contact",
+      "path": "docs/screenshots/contact-phone.png"
+    }
+  ]
+}

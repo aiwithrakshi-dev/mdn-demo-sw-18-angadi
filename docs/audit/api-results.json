@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Demo sign-in owner@mysurusilk.demo",
+    "status": "pass"
+  },
+  {
+    "name": "Demo sign-in packer@mysurusilk.demo",
+    "status": "pass"
+  },
+  {
+    "name": "Demo sign-in owner@chaicrumbs.demo",
+    "status": "pass"
+  },
+  {
+    "name": "Demo sign-in owner@hassanhandmade.demo",
+    "status": "pass"
+  },
+  {
+    "name": "Demo sign-in staff@hassanhandmade.demo",
+    "status": "pass"
+  },
+  {
+    "name": "Demo sign-in admin@angadi.demo",
+    "status": "pass"
+  },
+  {
+    "name": "Three demo catalogs contain 80, 40 and 60 persisted products",
+    "status": "pass"
+  },
+  {
+    "name": "Server quote equals all charges and has no client-trusted price",
+    "status": "pass"
+  },
+  {
+    "name": "COD checkout persists immutable price and a private random token",
+    "status": "pass"
+  },
+  {
+    "name": "Guessed private token is 404",
+    "status": "pass"
+  },
+  {
+    "name": "Cross-shop order and product access is 404",
+    "status": "pass"
+  },
+  {
+    "name": "Staff cannot mark paid or mutate customer/catalog/settings",
+    "status": "pass"
+  },
+  {
+    "name": "Unconfirmed COD cannot be packed, including batch",
+    "status": "pass"
+  },
+  {
+    "name": "Buyer confirms COD, status persists after API reload",
+    "status": "pass"
+  },
+  {
+    "name": "Confirmed order packs through guarded status route",
+    "status": "pass"
+  },
+  {
+    "name": "Owner saves partial policies without losing delivery fees",
+    "status": "pass"
+  },
+  {
+    "name": "Owner team list and admin system are backed by real records",
+    "status": "pass"
+  }
+]
